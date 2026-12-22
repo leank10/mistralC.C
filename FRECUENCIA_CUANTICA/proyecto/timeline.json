@@ -1,0 +1,866 @@
+{
+  "fps": 30,
+  "total_duration": 61.05,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_gancho",
+      "text": "Y si te dijera que todo lo que existe, desde tu celular hasta las estrellas, vibra a una frecuencia?",
+      "start": 0.4,
+      "end": 6.04,
+      "duration": 5.64
+    },
+    {
+      "name": "02_campos",
+      "text": "En la física cuántica, la materia no son bolitas: son excitaciones de campos que llenan todo el espacio. Como olas en un estanque, pero en el vacío.",
+      "start": 6.54,
+      "end": 15.54,
+      "duration": 9.0
+    },
+    {
+      "name": "03_frecuencia",
+      "text": "Cada excitación oscila a una frecuencia: cuántas veces por segundo. Y la energía viaja en paquetes llamados fotones, con E igual a h por frecuencia. Más frecuencia, más energía.",
+      "start": 16.04,
+      "end": 27.75,
+      "duration": 11.71
+    },
+    {
+      "name": "04_conexiones",
+      "text": "Y las conexiones existen de verdad: el entrelazamiento cuántico hace que dos partículas compartan un estado, aunque estén lejos. No viajan mensajes, pero están ligados.",
+      "start": 28.25,
+      "end": 38.76,
+      "duration": 10.51
+    },
+    {
+      "name": "05_aclaracion",
+      "text": "Ojo: la física no dice que los pensamientos atraigan cosas. La ley de atracción es una idea filosófica, no un principio comprobable. La frecuencia, en serio, es oscilación medible.",
+      "start": 39.26,
+      "end": 51.07,
+      "duration": 11.81
+    },
+    {
+      "name": "06_cta",
+      "text": "Qué quieres ver por dentro la próxima? Cuéntanos y suscríbete.",
+      "start": 51.57,
+      "end": 56.2,
+      "duration": 4.63
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "gancho",
+      "start": 0.0,
+      "end": 6.54
+    },
+    {
+      "id": 2,
+      "name": "campos",
+      "start": 6.54,
+      "end": 16.04
+    },
+    {
+      "id": 3,
+      "name": "frecuencia",
+      "start": 16.04,
+      "end": 28.25
+    },
+    {
+      "id": 4,
+      "name": "conexiones",
+      "start": 28.25,
+      "end": 39.26
+    },
+    {
+      "id": 5,
+      "name": "aclaracion",
+      "start": 39.26,
+      "end": 51.57
+    },
+    {
+      "id": 6,
+      "name": "cta",
+      "start": 51.57,
+      "end": 56.55
+    },
+    {
+      "id": 7,
+      "name": "tarjeta_final",
+      "start": 56.55,
+      "end": 61.05
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.44,
+      "end": 3.313,
+      "lines": [
+        [
+          {
+            "text": "¿Y",
+            "key": "Y"
+          },
+          {
+            "text": "si",
+            "key": "SI"
+          },
+          {
+            "text": "te",
+            "key": "TE"
+          },
+          {
+            "text": "dijera",
+            "key": "DIJERA"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "todo",
+            "key": "TODO"
+          },
+          {
+            "text": "lo",
+            "key": "LO"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          }
+        ],
+        [
+          {
+            "text": "existe,",
+            "key": "EXISTE"
+          },
+          {
+            "text": "desde",
+            "key": "DESDE"
+          },
+          {
+            "text": "tu",
+            "key": "TU"
+          },
+          {
+            "text": "celular",
+            "key": "CELULAR"
+          },
+          {
+            "text": "hasta",
+            "key": "HASTA"
+          },
+          {
+            "text": "las",
+            "key": "LAS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.353,
+      "end": 5.534,
+      "lines": [
+        [
+          {
+            "text": "estrellas,",
+            "key": "ESTRELLAS"
+          },
+          {
+            "text": "vibra",
+            "key": "VIBRA"
+          },
+          {
+            "text": "a",
+            "key": "A"
+          },
+          {
+            "text": "una",
+            "key": "UNA"
+          },
+          {
+            "text": "frecuencia?",
+            "key": "FRECUENCIA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.577,
+      "end": 9.205,
+      "lines": [
+        [
+          {
+            "text": "En",
+            "key": "EN"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "física",
+            "key": "FÍSICA"
+          },
+          {
+            "text": "cuántica,",
+            "key": "CUÁNTICA"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          }
+        ],
+        [
+          {
+            "text": "materia",
+            "key": "MATERIA"
+          },
+          {
+            "text": "no",
+            "key": "NO"
+          },
+          {
+            "text": "son",
+            "key": "SON"
+          },
+          {
+            "text": "bolitas:",
+            "key": "BOLITAS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.245,
+      "end": 11.973,
+      "lines": [
+        [
+          {
+            "text": "son",
+            "key": "SON"
+          },
+          {
+            "text": "excitaciones",
+            "key": "EXCITACIONES"
+          },
+          {
+            "text": "de",
+            "key": "DE"
+          },
+          {
+            "text": "campos",
+            "key": "CAMPOS"
+          }
+        ],
+        [
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "llenan",
+            "key": "LLENAN"
+          },
+          {
+            "text": "todo",
+            "key": "TODO"
+          },
+          {
+            "text": "el",
+            "key": "EL"
+          },
+          {
+            "text": "espacio.",
+            "key": "ESPACIO"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.401,
+      "end": 15.04,
+      "lines": [
+        [
+          {
+            "text": "Como",
+            "key": "COMO"
+          },
+          {
+            "text": "olas",
+            "key": "OLAS"
+          },
+          {
+            "text": "en",
+            "key": "EN"
+          },
+          {
+            "text": "un",
+            "key": "UN"
+          }
+        ],
+        [
+          {
+            "text": "estanque,",
+            "key": "ESTANQUE"
+          },
+          {
+            "text": "pero",
+            "key": "PERO"
+          },
+          {
+            "text": "en",
+            "key": "EN"
+          },
+          {
+            "text": "el",
+            "key": "EL"
+          },
+          {
+            "text": "vacío.",
+            "key": "VACÍO"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.08,
+      "end": 18.161,
+      "lines": [
+        [
+          {
+            "text": "Cada",
+            "key": "CADA"
+          },
+          {
+            "text": "excitación",
+            "key": "EXCITACIÓN"
+          },
+          {
+            "text": "oscila",
+            "key": "OSCILA"
+          }
+        ],
+        [
+          {
+            "text": "a",
+            "key": "A"
+          },
+          {
+            "text": "una",
+            "key": "UNA"
+          },
+          {
+            "text": "frecuencia:",
+            "key": "FRECUENCIA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.201,
+      "end": 19.857,
+      "lines": [
+        [
+          {
+            "text": "cuántas",
+            "key": "CUÁNTAS"
+          },
+          {
+            "text": "veces",
+            "key": "VECES"
+          },
+          {
+            "text": "por",
+            "key": "POR"
+          },
+          {
+            "text": "segundo.",
+            "key": "SEGUNDO"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.28,
+      "end": 22.025000000000002,
+      "lines": [
+        [
+          {
+            "text": "Y",
+            "key": "Y"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "energía",
+            "key": "ENERGÍA"
+          },
+          {
+            "text": "viaja",
+            "key": "VIAJA"
+          },
+          {
+            "text": "en",
+            "key": "EN"
+          }
+        ],
+        [
+          {
+            "text": "paquetes",
+            "key": "PAQUETES"
+          },
+          {
+            "text": "llamados",
+            "key": "LLAMADOS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.065,
+      "end": 24.66,
+      "lines": [
+        [
+          {
+            "text": "fotones,",
+            "key": "FOTONES"
+          },
+          {
+            "text": "con",
+            "key": "CON"
+          },
+          {
+            "text": "E",
+            "key": "E"
+          },
+          {
+            "text": "igual",
+            "key": "IGUAL"
+          }
+        ],
+        [
+          {
+            "text": "a",
+            "key": "A"
+          },
+          {
+            "text": "h",
+            "key": "H"
+          },
+          {
+            "text": "por",
+            "key": "POR"
+          },
+          {
+            "text": "frecuencia.",
+            "key": "FRECUENCIA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.09,
+      "end": 27.249,
+      "lines": [
+        [
+          {
+            "text": "Más",
+            "key": "MÁS"
+          },
+          {
+            "text": "frecuencia,",
+            "key": "FRECUENCIA"
+          },
+          {
+            "text": "más",
+            "key": "MÁS"
+          },
+          {
+            "text": "energía.",
+            "key": "ENERGÍA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 28.287,
+      "end": 30.1,
+      "lines": [
+        [
+          {
+            "text": "Y",
+            "key": "Y"
+          },
+          {
+            "text": "las",
+            "key": "LAS"
+          },
+          {
+            "text": "conexiones",
+            "key": "CONEXIONES"
+          }
+        ],
+        [
+          {
+            "text": "existen",
+            "key": "EXISTEN"
+          },
+          {
+            "text": "de",
+            "key": "DE"
+          },
+          {
+            "text": "verdad:",
+            "key": "VERDAD"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.14,
+      "end": 32.879,
+      "lines": [
+        [
+          {
+            "text": "el",
+            "key": "EL"
+          },
+          {
+            "text": "entrelazamiento",
+            "key": "ENTRELAZAMIENTO"
+          },
+          {
+            "text": "cuántico",
+            "key": "CUÁNTICO"
+          },
+          {
+            "text": "hace",
+            "key": "HACE"
+          }
+        ],
+        [
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "dos",
+            "key": "DOS"
+          },
+          {
+            "text": "partículas",
+            "key": "PARTÍCULAS"
+          },
+          {
+            "text": "compartan",
+            "key": "COMPARTAN"
+          },
+          {
+            "text": "un",
+            "key": "UN"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 32.919,
+      "end": 35.106,
+      "lines": [
+        [
+          {
+            "text": "estado,",
+            "key": "ESTADO"
+          },
+          {
+            "text": "aunque",
+            "key": "AUNQUE"
+          },
+          {
+            "text": "estén",
+            "key": "ESTÉN"
+          },
+          {
+            "text": "lejos.",
+            "key": "LEJOS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 35.536,
+      "end": 38.254,
+      "lines": [
+        [
+          {
+            "text": "No",
+            "key": "NO"
+          },
+          {
+            "text": "viajan",
+            "key": "VIAJAN"
+          },
+          {
+            "text": "mensajes,",
+            "key": "MENSAJES"
+          }
+        ],
+        [
+          {
+            "text": "pero",
+            "key": "PERO"
+          },
+          {
+            "text": "están",
+            "key": "ESTÁN"
+          },
+          {
+            "text": "ligados.",
+            "key": "LIGADOS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 39.3,
+      "end": 42.81,
+      "lines": [
+        [
+          {
+            "text": "Ojo:",
+            "key": "OJO"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "física",
+            "key": "FÍSICA"
+          },
+          {
+            "text": "no",
+            "key": "NO"
+          },
+          {
+            "text": "dice",
+            "key": "DICE"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "los",
+            "key": "LOS"
+          }
+        ],
+        [
+          {
+            "text": "pensamientos",
+            "key": "PENSAMIENTOS"
+          },
+          {
+            "text": "atraigan",
+            "key": "ATRAIGAN"
+          },
+          {
+            "text": "cosas.",
+            "key": "COSAS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 43.234,
+      "end": 44.589,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA"
+          },
+          {
+            "text": "ley",
+            "key": "LEY"
+          },
+          {
+            "text": "de",
+            "key": "DE"
+          },
+          {
+            "text": "atracción",
+            "key": "ATRACCIÓN"
+          },
+          {
+            "text": "es",
+            "key": "ES"
+          },
+          {
+            "text": "una",
+            "key": "UNA"
+          },
+          {
+            "text": "idea",
+            "key": "IDEA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 44.629,
+      "end": 47.056,
+      "lines": [
+        [
+          {
+            "text": "filosófica,",
+            "key": "FILOSÓFICA"
+          },
+          {
+            "text": "no",
+            "key": "NO"
+          },
+          {
+            "text": "un",
+            "key": "UN"
+          }
+        ],
+        [
+          {
+            "text": "principio",
+            "key": "PRINCIPIO"
+          },
+          {
+            "text": "comprobable.",
+            "key": "COMPROBABLE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 47.487,
+      "end": 50.572,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA"
+          },
+          {
+            "text": "frecuencia,",
+            "key": "FRECUENCIA"
+          },
+          {
+            "text": "en",
+            "key": "EN"
+          },
+          {
+            "text": "serio,",
+            "key": "SERIO"
+          }
+        ],
+        [
+          {
+            "text": "es",
+            "key": "ES"
+          },
+          {
+            "text": "oscilación",
+            "key": "OSCILACIÓN"
+          },
+          {
+            "text": "medible.",
+            "key": "MEDIBLE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 51.61,
+      "end": 53.646,
+      "lines": [
+        [
+          {
+            "text": "¿Qué",
+            "key": "QUÉ"
+          },
+          {
+            "text": "quieres",
+            "key": "QUIERES"
+          },
+          {
+            "text": "ver",
+            "key": "VER"
+          },
+          {
+            "text": "por",
+            "key": "POR"
+          }
+        ],
+        [
+          {
+            "text": "dentro",
+            "key": "DENTRO"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "próxima?",
+            "key": "PRÓXIMA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 54.071,
+      "end": 55.706,
+      "lines": [
+        [
+          {
+            "text": "Cuéntanos",
+            "key": "CUÉNTANOS"
+          },
+          {
+            "text": "y",
+            "key": "Y"
+          },
+          {
+            "text": "suscríbete.",
+            "key": "SUSCRÍBETE"
+          }
+        ]
+      ]
+    }
+  ],
+  "keyword_colors": {
+    "FRECUENCIA": "cyan",
+    "ENERGÍA": "cyan",
+    "ENERGIA": "cyan",
+    "CUÁNTICO": "violet",
+    "CUÁNTICA": "violet",
+    "CUANTICO": "violet",
+    "CUANTICA": "violet",
+    "CAMPO": "cyan",
+    "CAMPOS": "cyan",
+    "CONEXIONES": "cyan",
+    "ENTRELAZAMIENTO": "violet",
+    "FOTON": "cyan",
+    "FOTONES": "cyan",
+    "OSCILACIÓN": "cyan",
+    "OSCILACION": "cyan",
+    "REALIDAD": "violet"
+  },
+  "narration_end": 56.2,
+  "final_card_start": 56.55,
+  "final_card": {
+    "kicker": "FÍSICA CUÁNTICA SIN MITOS",
+    "title": "SUSCRÍBETE",
+    "subtitle": "¿Qué quieres ver por dentro la próxima?",
+    "hashtags": "#FISICACUÁNTICA  #FRECUENCIA  #ENERGÍA"
+  }
+}
