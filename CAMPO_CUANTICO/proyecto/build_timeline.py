@@ -1,0 +1,234 @@
+"""Construye la linea de tiempo del video: segmentos, palabras absolutas, subtitulos y SRT."""
+import json
+import os
+import subprocess
+
+BASE = os.path.join(os.path.dirname(__file__), "..")
+AUDIO = os.path.join(BASE, "audio")
+FFMPEG = subprocess.check_output(
+    ["python3", "-c", "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())"]
+).decode().strip()
+
+FPS = 30
+TOTAL_DUR = 45.0
+LEAD_IN = 0.4
+GAP = 0.5
+FINAL_CARD_START = 40.0
+
+KEYWORD_COLORS = {
+    "ENERGÍA": "cyan", "ENERGIA": "cyan",
+    "CAMPO": "cyan", "CAMPOS": "cyan",
+    "CUÁNTICO": "violet", "CUÁNTICOS": "violet", "CUANTICO": "violet", "CUANTICOS": "violet",
+    "UNIVERSO": "cyan",
+    "REALIDAD": "violet",
+}
+
+
+def decode_duration(mp3_path: str) -> float:
+    wav_path = mp3_path.replace(".mp3", ".wav")
+    subprocess.run(
+        [FFMPEG, "-y", "-i", mp3_path, "-ar", "44100", "-ac", "1", wav_path],
+        check=True, capture_output=True,
+    )
+    out = subprocess.run(
+        [FFMPEG, "-i", wav_path], capture_output=True, text=True
+    ).stderr
+    for line in out.splitlines():
+        if "Duration:" in line:
+            ts = line.split("Duration:")[1].split(",")[0].strip()
+            h, m, s = ts.split(":")
+            return int(h) * 3600 + int(m) * 60 + float(s)
+    raise RuntimeError(f"Sin duracion para {mp3_path}")
+
+
+def strip_punct(word: str) -> str:
+    return word.strip("¿?¡!.,;:'\"").upper()
+
+
+def normalize(word: str) -> str:
+    return word.strip("¿?¡!.,;:'\"").lower()
+
+
+from PIL import ImageFont
+FONT_SUB = ImageFont.truetype(
+    os.path.join(BASE, "recursos", "fuentes", "Montserrat-Bold.ttf"), 52)
+MAX_LINE_W = 930
+SPACE_W = FONT_SUB.getlength(" ")
+
+
+def line_width(words: list) -> float:
+    return sum(FONT_SUB.getlength(w["text"]) for w in words) + SPACE_W * (len(words) - 1)
+
+
+def align_punctuation(words: list, text: str, opening_sign: bool = False) -> list:
+    tokens = text.split()
+    if opening_sign and tokens:
+        tokens[0] = "¿" + tokens[0]
+    out, ti = [], 0
+    for w in words:
+        nw = normalize(w["text"])
+        found = None
+        for j in range(ti, min(ti + 3, len(tokens))):
+            if normalize(tokens[j]) == nw:
+                found = j
+                break
+        if found is None and ti < len(tokens) and normalize(tokens[ti]) == nw:
+            found = ti
+        if found is None:
+            print(f"  Warning: no se alingo '{w['text']}' con el texto original")
+            out.append(w)
+        else:
+            out.append({**w, "text": tokens[found]})
+            ti = found + 1
+    return out
+
+
+def fits_two_lines(chunk: list) -> bool:
+    if line_width(chunk) <= MAX_LINE_W:
+        return True
+    for i in range(1, len(chunk)):
+        if line_width(chunk[:i]) <= MAX_LINE_W and line_width(chunk[i:]) <= MAX_LINE_W:
+            return True
+    return False
+
+
+def best_split(chunk: list) -> list:
+    if len(chunk) == 1 or line_width(chunk) <= MAX_LINE_W:
+        return [chunk]
+    best, best_score = None, None
+    for i in range(1, len(chunk)):
+        w1, w2 = line_width(chunk[:i]), line_width(chunk[i:])
+        if w1 <= MAX_LINE_W and w2 <= MAX_LINE_W:
+            score = abs(w1 - w2)
+            if best_score is None or score < best_score:
+                best, best_score = i, score
+    if best is None:
+        return [chunk]
+    return [chunk[:best], chunk[best:]]
+
+
+def chunk_words(words: list) -> list:
+    chunks, current = [], []
+    for w in words:
+        trial = current + [w]
+        if current and not fits_two_lines(trial):
+            chunks.append(current)
+            current = [w]
+        else:
+            current = trial
+        if w["text"].rstrip().endswith((".", "?", ":")):
+            chunks.append(current)
+            current = []
+    if current:
+        chunks.append(current)
+    merged = []
+    for chunk in chunks:
+        if merged and len(chunk) < 3 and fits_two_lines(merged[-1] + chunk):
+            merged[-1] = merged[-1] + chunk
+        else:
+            merged.append(chunk)
+    # Rebalanceo: si el ultimo chunk de una oracion queda con 1-2 palabras,
+    # se reparten las palabras de ambos chunks en dos mitades equilibradas.
+    final = []
+    for chunk in merged:
+        if (final and len(chunk) <= 2
+                and not final[-1][-1]["text"].rstrip().endswith((".", "?", ":"))):
+            combined = final[-1] + chunk
+            best, best_score = None, None
+            for i in range(3, len(combined) - 2):
+                p1, p2 = combined[:i], combined[i:]
+                if fits_two_lines(p1) and fits_two_lines(p2):
+                    score = abs(line_width(sum(best_split(p1), [])) - line_width(sum(best_split(p2), [])))
+                    if best_score is None or score < best_score:
+                        best, best_score = (p1, p2), score
+            if best:
+                final[-1] = best[0]
+                final.append(best[1])
+                continue
+        final.append(chunk)
+    return final
+
+
+def srt_ts(t: float) -> str:
+    ms = int(round(t * 1000))
+    h, ms = divmod(ms, 3600_000)
+    m, ms = divmod(ms, 60_000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def main():
+    with open(os.path.join(AUDIO, "narration_segments.json")) as f:
+        segments = json.load(f)
+
+    t = LEAD_IN
+    timeline_segments = []
+    all_captions = []
+    for seg in segments:
+        dur = decode_duration(seg["mp3"])
+        with open(seg["mp3"].replace(".mp3", "_words.json")) as f:
+            words = json.load(f)
+        words = align_punctuation(words, seg["text"], opening_sign=(seg["name"] == "01_gancho"))
+        for w in words:
+            w["abs_offset"] = t + w["offset"]
+        start, end = t, t + dur
+        timeline_segments.append({
+            "name": seg["name"], "text": seg["text"],
+            "start": round(start, 3), "end": round(end, 3), "duration": round(dur, 3),
+        })
+        for chunk in chunk_words(words):
+            cap_start = max(start, chunk[0]["abs_offset"] - 0.06)
+            cap_end = chunk[-1]["abs_offset"] + chunk[-1]["duration"] + 0.28
+            all_captions.append({
+                "start": round(cap_start, 3),
+                "end": round(cap_end, 3),
+                "lines": [[{"text": w["text"], "key": strip_punct(w["text"])} for w in line]
+                          for line in best_split(chunk)],
+            })
+        t = end + GAP
+
+    for i in range(len(all_captions) - 1):
+        all_captions[i]["end"] = min(all_captions[i]["end"], all_captions[i + 1]["start"] - 0.04)
+
+    narration_end = timeline_segments[-1]["end"]
+    final_start = max(FINAL_CARD_START, narration_end + 0.35)
+    total = max(TOTAL_DUR, final_start + 4.2)
+
+    scene_bounds = [0.0] + [s["start"] for s in timeline_segments[1:]] + [final_start, total]
+    scenes = [
+        {"id": 1, "name": "gancho", "start": scene_bounds[0], "end": scene_bounds[1]},
+        {"id": 2, "name": "campo_cuantico", "start": scene_bounds[1], "end": scene_bounds[2]},
+        {"id": 3, "name": "campo_electromagnetico", "start": scene_bounds[2], "end": scene_bounds[3]},
+        {"id": 4, "name": "reflexion", "start": scene_bounds[3], "end": scene_bounds[4]},
+        {"id": 5, "name": "cierre", "start": scene_bounds[4], "end": scene_bounds[5]},
+        {"id": 6, "name": "pregunta_final", "start": scene_bounds[5], "end": scene_bounds[6]},
+    ]
+
+    data = {
+        "fps": FPS, "total_duration": round(total, 3),
+        "width": 1080, "height": 1920,
+        "segments": timeline_segments,
+        "scenes": scenes,
+        "captions": all_captions,
+        "keyword_colors": KEYWORD_COLORS,
+        "final_question": "¿Qué parte del universo todavía no comprendemos?",
+        "narration_end": round(narration_end, 3),
+        "final_card_start": round(final_start, 3),
+    }
+    with open(os.path.join(BASE, "proyecto", "timeline.json"), "w") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+    with open(os.path.join(BASE, "recursos", "subtitulos.srt"), "w") as f:
+        for i, cap in enumerate(all_captions, 1):
+            text = "\n".join(" ".join(w["text"] for w in line) for line in cap["lines"])
+            f.write(f"{i}\n{srt_ts(cap['start'])} --> {srt_ts(cap['end'])}\n{text}\n\n")
+
+    print(f"Duracion total: {total:.2f}s | fin narracion: {narration_end:.2f}s | tarjeta final: {final_start:.2f}s")
+    for s in timeline_segments:
+        print(f"  {s['name']}: {s['start']:.2f} -> {s['end']:.2f} ({s['duration']:.2f}s)")
+    for sc in scenes:
+        print(f"  escena {sc['id']} {sc['name']}: {sc['start']:.2f} -> {sc['end']:.2f}")
+    print(f"Subtitulos: {len(all_captions)}")
+
+
+main()

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "Y si te dijera que todo lo que ves está conectado por campos invisibles?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/CAMPO_CUANTICO/proyecto/../audio/narr_01_gancho.mp3"
+  },
+  {
+    "name": "02_desarrollo",
+    "text": "En física, la materia no es solo un conjunto de pequeñas bolitas. La física moderna describe las partículas como excitaciones de campos cuánticos que existen en todo el espacio.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/CAMPO_CUANTICO/proyecto/../audio/narr_02_desarrollo.mp3"
+  },
+  {
+    "name": "03_electromagnetico",
+    "text": "El campo electromagnético, por ejemplo, nos permite comprender la luz y muchas de las interacciones que experimentamos a diario.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/CAMPO_CUANTICO/proyecto/../audio/narr_03_electromagnetico.mp3"
+  },
+  {
+    "name": "04_reflexion",
+    "text": "Esto nos recuerda algo fascinante: el universo es mucho más dinámico y complejo de lo que nuestros sentidos pueden percibir.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/CAMPO_CUANTICO/proyecto/../audio/narr_04_reflexion.mp3"
+  },
+  {
+    "name": "05_cierre",
+    "text": "Pero atención: la física cuántica no demuestra que tus pensamientos puedan materializar cualquier cosa. La realidad es mucho más interesante que cualquier mito.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/CAMPO_CUANTICO/proyecto/../audio/narr_05_cierre.mp3"
+  }
+]

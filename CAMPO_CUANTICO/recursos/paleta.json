@@ -1,0 +1,19 @@
+{
+  "nombre": "Campo Cuántico — paleta oficial",
+  "colores": {
+    "negro_espacial": "#04060E",
+    "azul_profundo": "#0A1633",
+    "cyan_luminoso": "#22D3EE",
+    "violeta": "#A78BFA",
+    "blanco_texto": "#EBF2FF"
+  },
+  "tipografias": {
+    "subtitulos": "Montserrat Bold 52 px",
+    "tarjeta_final": "Montserrat ExtraBold 76 px"
+  },
+  "reglas": {
+    "subtitulos": "blanco, máximo 2 líneas, keywords cyan/violeta, zona segura inferior de Shorts",
+    "fondos": "gradientes negro espacial a azul profundo con viñeteado",
+    "partículas": "cyan, violeta y blanco con glow"
+  }
+}
