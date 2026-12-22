@@ -1,0 +1,14 @@
+{
+  "nombre": "Paradigma Proctor 2.5D — paleta neón",
+  "colores": {
+    "fondo_oscuro": "#03040A",
+    "cyan_neon": "#00E5FF",
+    "violeta_neon": "#8B5CF6",
+    "magenta_neon": "#FF2FD6",
+    "rojo_limitante": "#FF3B5C",
+    "lima_reprogramado": "#A3FF12",
+    "blanco": "#EBF2FF"
+  },
+  "estilo": "2.5D: capas z, paralaje, camera suave, contours neon, fondo oscuro",
+  "sincronizacion": "17 eventos keyword disparanpopup + visual; subtitulos karaoke con palabra activa en cyan"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "Según Bob Proctor, tu realidad no la crea el mundo exterior: la crea tu paradigma.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_PROCTOR/proyecto/../audio/narr_01_gancho.mp3"
+  },
+  {
+    "name": "02_mentes",
+    "text": "Tu mente consciente procesa apenas el doce por ciento. El subconsciente maneja el ochenta y ocho por ciento restante.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_PROCTOR/proyecto/../audio/narr_02_mentes.mp3"
+  },
+  {
+    "name": "03_entrada",
+    "text": "Los pensamientos entran como imágenes por el consciente, bajan al subconsciente y ahí quedan grabados.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_PROCTOR/proyecto/../audio/narr_03_entrada.mp3"
+  },
+  {
+    "name": "04_paradigma",
+    "text": "Ese conjunto de grabaciones forma tu paradigma: el programa invisible que define tus resultados.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_PROCTOR/proyecto/../audio/narr_04_paradigma.mp3"
+  },
+  {
+    "name": "05_reprograma",
+    "text": "Si el programa es limitante, los resultados se repiten. Reprográmalo, y tus resultados cambian.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_PROCTOR/proyecto/../audio/narr_05_reprograma.mp3"
+  },
+  {
+    "name": "06_cierre",
+    "text": "Entonces, cuál es el programa que estás repitiendo hoy?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_PROCTOR/proyecto/../audio/narr_06_cierre.mp3"
+  }
+]
