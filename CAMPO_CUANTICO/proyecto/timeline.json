@@ -1,0 +1,660 @@
+{
+  "fps": 30,
+  "total_duration": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_gancho",
+      "text": "Y si te dijera que todo lo que ves está conectado por campos invisibles?",
+      "start": 0.4,
+      "end": 4.58,
+      "duration": 4.18
+    },
+    {
+      "name": "02_desarrollo",
+      "text": "En física, la materia no es solo un conjunto de pequeñas bolitas. La física moderna describe las partículas como excitaciones de campos cuánticos que existen en todo el espacio.",
+      "start": 5.08,
+      "end": 15.18,
+      "duration": 10.1
+    },
+    {
+      "name": "03_electromagnetico",
+      "text": "El campo electromagnético, por ejemplo, nos permite comprender la luz y muchas de las interacciones que experimentamos a diario.",
+      "start": 15.68,
+      "end": 22.95,
+      "duration": 7.27
+    },
+    {
+      "name": "04_reflexion",
+      "text": "Esto nos recuerda algo fascinante: el universo es mucho más dinámico y complejo de lo que nuestros sentidos pueden percibir.",
+      "start": 23.45,
+      "end": 30.05,
+      "duration": 6.6
+    },
+    {
+      "name": "05_cierre",
+      "text": "Pero atención: la física cuántica no demuestra que tus pensamientos puedan materializar cualquier cosa. La realidad es mucho más interesante que cualquier mito.",
+      "start": 30.55,
+      "end": 39.65,
+      "duration": 9.1
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "gancho",
+      "start": 0.0,
+      "end": 5.08
+    },
+    {
+      "id": 2,
+      "name": "campo_cuantico",
+      "start": 5.08,
+      "end": 15.68
+    },
+    {
+      "id": 3,
+      "name": "campo_electromagnetico",
+      "start": 15.68,
+      "end": 23.45
+    },
+    {
+      "id": 4,
+      "name": "reflexion",
+      "start": 23.45,
+      "end": 30.55
+    },
+    {
+      "id": 5,
+      "name": "cierre",
+      "start": 30.55,
+      "end": 40.0
+    },
+    {
+      "id": 6,
+      "name": "pregunta_final",
+      "start": 40.0,
+      "end": 45.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.44,
+      "end": 2.041,
+      "lines": [
+        [
+          {
+            "text": "¿Y",
+            "key": "Y"
+          },
+          {
+            "text": "si",
+            "key": "SI"
+          },
+          {
+            "text": "te",
+            "key": "TE"
+          },
+          {
+            "text": "dijera",
+            "key": "DIJERA"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          }
+        ],
+        [
+          {
+            "text": "todo",
+            "key": "TODO"
+          },
+          {
+            "text": "lo",
+            "key": "LO"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "ves",
+            "key": "VES"
+          },
+          {
+            "text": "está",
+            "key": "ESTÁ"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 2.081,
+      "end": 4.072,
+      "lines": [
+        [
+          {
+            "text": "conectado",
+            "key": "CONECTADO"
+          },
+          {
+            "text": "por",
+            "key": "POR"
+          },
+          {
+            "text": "campos",
+            "key": "CAMPOS"
+          },
+          {
+            "text": "invisibles?",
+            "key": "INVISIBLES"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.117,
+      "end": 8.739,
+      "lines": [
+        [
+          {
+            "text": "En",
+            "key": "EN"
+          },
+          {
+            "text": "física,",
+            "key": "FÍSICA"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "materia",
+            "key": "MATERIA"
+          },
+          {
+            "text": "no",
+            "key": "NO"
+          },
+          {
+            "text": "es",
+            "key": "ES"
+          },
+          {
+            "text": "solo",
+            "key": "SOLO"
+          },
+          {
+            "text": "un",
+            "key": "UN"
+          }
+        ],
+        [
+          {
+            "text": "conjunto",
+            "key": "CONJUNTO"
+          },
+          {
+            "text": "de",
+            "key": "DE"
+          },
+          {
+            "text": "pequeñas",
+            "key": "PEQUEÑAS"
+          },
+          {
+            "text": "bolitas.",
+            "key": "BOLITAS"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 9.166,
+      "end": 12.017000000000001,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA"
+          },
+          {
+            "text": "física",
+            "key": "FÍSICA"
+          },
+          {
+            "text": "moderna",
+            "key": "MODERNA"
+          },
+          {
+            "text": "describe",
+            "key": "DESCRIBE"
+          },
+          {
+            "text": "las",
+            "key": "LAS"
+          }
+        ],
+        [
+          {
+            "text": "partículas",
+            "key": "PARTÍCULAS"
+          },
+          {
+            "text": "como",
+            "key": "COMO"
+          },
+          {
+            "text": "excitaciones",
+            "key": "EXCITACIONES"
+          },
+          {
+            "text": "de",
+            "key": "DE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.057,
+      "end": 14.673,
+      "lines": [
+        [
+          {
+            "text": "campos",
+            "key": "CAMPOS"
+          },
+          {
+            "text": "cuánticos",
+            "key": "CUÁNTICOS"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          }
+        ],
+        [
+          {
+            "text": "existen",
+            "key": "EXISTEN"
+          },
+          {
+            "text": "en",
+            "key": "EN"
+          },
+          {
+            "text": "todo",
+            "key": "TODO"
+          },
+          {
+            "text": "el",
+            "key": "EL"
+          },
+          {
+            "text": "espacio.",
+            "key": "ESPACIO"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 15.717,
+      "end": 18.643,
+      "lines": [
+        [
+          {
+            "text": "El",
+            "key": "EL"
+          },
+          {
+            "text": "campo",
+            "key": "CAMPO"
+          },
+          {
+            "text": "electromagnético,",
+            "key": "ELECTROMAGNÉTICO"
+          }
+        ],
+        [
+          {
+            "text": "por",
+            "key": "POR"
+          },
+          {
+            "text": "ejemplo,",
+            "key": "EJEMPLO"
+          },
+          {
+            "text": "nos",
+            "key": "NOS"
+          },
+          {
+            "text": "permite",
+            "key": "PERMITE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.683,
+      "end": 20.809,
+      "lines": [
+        [
+          {
+            "text": "comprender",
+            "key": "COMPRENDER"
+          },
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "luz",
+            "key": "LUZ"
+          },
+          {
+            "text": "y",
+            "key": "Y"
+          },
+          {
+            "text": "muchas",
+            "key": "MUCHAS"
+          }
+        ],
+        [
+          {
+            "text": "de",
+            "key": "DE"
+          },
+          {
+            "text": "las",
+            "key": "LAS"
+          },
+          {
+            "text": "interacciones",
+            "key": "INTERACCIONES"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.849,
+      "end": 22.45,
+      "lines": [
+        [
+          {
+            "text": "experimentamos",
+            "key": "EXPERIMENTAMOS"
+          },
+          {
+            "text": "a",
+            "key": "A"
+          },
+          {
+            "text": "diario.",
+            "key": "DIARIO"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 23.49,
+      "end": 25.286,
+      "lines": [
+        [
+          {
+            "text": "Esto",
+            "key": "ESTO"
+          },
+          {
+            "text": "nos",
+            "key": "NOS"
+          },
+          {
+            "text": "recuerda",
+            "key": "RECUERDA"
+          }
+        ],
+        [
+          {
+            "text": "algo",
+            "key": "ALGO"
+          },
+          {
+            "text": "fascinante:",
+            "key": "FASCINANTE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.326,
+      "end": 27.663,
+      "lines": [
+        [
+          {
+            "text": "el",
+            "key": "EL"
+          },
+          {
+            "text": "universo",
+            "key": "UNIVERSO"
+          },
+          {
+            "text": "es",
+            "key": "ES"
+          },
+          {
+            "text": "mucho",
+            "key": "MUCHO"
+          },
+          {
+            "text": "más",
+            "key": "MÁS"
+          }
+        ],
+        [
+          {
+            "text": "dinámico",
+            "key": "DINÁMICO"
+          },
+          {
+            "text": "y",
+            "key": "Y"
+          },
+          {
+            "text": "complejo",
+            "key": "COMPLEJO"
+          },
+          {
+            "text": "de",
+            "key": "DE"
+          },
+          {
+            "text": "lo",
+            "key": "LO"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.703,
+      "end": 29.561,
+      "lines": [
+        [
+          {
+            "text": "nuestros",
+            "key": "NUESTROS"
+          },
+          {
+            "text": "sentidos",
+            "key": "SENTIDOS"
+          }
+        ],
+        [
+          {
+            "text": "pueden",
+            "key": "PUEDEN"
+          },
+          {
+            "text": "percibir.",
+            "key": "PERCIBIR"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.59,
+      "end": 31.521,
+      "lines": [
+        [
+          {
+            "text": "Pero",
+            "key": "PERO"
+          },
+          {
+            "text": "atención:",
+            "key": "ATENCIÓN"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 31.561,
+      "end": 34.021,
+      "lines": [
+        [
+          {
+            "text": "la",
+            "key": "LA"
+          },
+          {
+            "text": "física",
+            "key": "FÍSICA"
+          },
+          {
+            "text": "cuántica",
+            "key": "CUÁNTICA"
+          },
+          {
+            "text": "no",
+            "key": "NO"
+          },
+          {
+            "text": "demuestra",
+            "key": "DEMUESTRA"
+          }
+        ],
+        [
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "tus",
+            "key": "TUS"
+          },
+          {
+            "text": "pensamientos",
+            "key": "PENSAMIENTOS"
+          },
+          {
+            "text": "puedan",
+            "key": "PUEDAN"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 34.061,
+      "end": 35.729,
+      "lines": [
+        [
+          {
+            "text": "materializar",
+            "key": "MATERIALIZAR"
+          },
+          {
+            "text": "cualquier",
+            "key": "CUALQUIER"
+          },
+          {
+            "text": "cosa.",
+            "key": "COSA"
+          }
+        ]
+      ]
+    },
+    {
+      "start": 36.154,
+      "end": 39.139,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA"
+          },
+          {
+            "text": "realidad",
+            "key": "REALIDAD"
+          },
+          {
+            "text": "es",
+            "key": "ES"
+          },
+          {
+            "text": "mucho",
+            "key": "MUCHO"
+          },
+          {
+            "text": "más",
+            "key": "MÁS"
+          }
+        ],
+        [
+          {
+            "text": "interesante",
+            "key": "INTERESANTE"
+          },
+          {
+            "text": "que",
+            "key": "QUE"
+          },
+          {
+            "text": "cualquier",
+            "key": "CUALQUIER"
+          },
+          {
+            "text": "mito.",
+            "key": "MITO"
+          }
+        ]
+      ]
+    }
+  ],
+  "keyword_colors": {
+    "ENERGÍA": "cyan",
+    "ENERGIA": "cyan",
+    "CAMPO": "cyan",
+    "CAMPOS": "cyan",
+    "CUÁNTICO": "violet",
+    "CUÁNTICOS": "violet",
+    "CUANTICO": "violet",
+    "CUANTICOS": "violet",
+    "UNIVERSO": "cyan",
+    "REALIDAD": "violet"
+  },
+  "final_question": "¿Qué parte del universo todavía no comprendemos?",
+  "narration_end": 39.65,
+  "final_card_start": 40.0
+}
