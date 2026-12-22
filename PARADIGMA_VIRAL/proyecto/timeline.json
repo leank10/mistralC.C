@@ -1,0 +1,1403 @@
+{
+  "fps": 30,
+  "total_duration": 70.0,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_coldopen",
+      "text": "Y si te dijera que... lo que ves no es la realidad... sino la interpretación de un programa que ni siquiera conoces?",
+      "start": 0.3,
+      "end": 7.69,
+      "duration": 7.39,
+      "rate": "-6%",
+      "pitch": "+8Hz"
+    },
+    {
+      "name": "02_proctor",
+      "text": "Eso es lo que enseña Bob Proctor: tu realidad la escribe tu paradigma... no el mundo exterior.",
+      "start": 8.14,
+      "end": 14.07,
+      "duration": 5.93,
+      "rate": "+0%",
+      "pitch": "+4Hz"
+    },
+    {
+      "name": "03_mentes",
+      "text": "Tu consciente procesa solo el doce por ciento de tus experiencias. El ochenta y ocho por ciento restante vive en el subconsciente... sin que lo notes.",
+      "start": 14.52,
+      "end": 23.59,
+      "duration": 9.07,
+      "rate": "+8%",
+      "pitch": "+2Hz"
+    },
+    {
+      "name": "04_entrada",
+      "text": "Cada pensamiento entra como una imagen, baja al subconsciente y queda grabado ahí... una y otra vez.",
+      "start": 24.04,
+      "end": 29.73,
+      "duration": 5.69,
+      "rate": "+8%",
+      "pitch": "+2Hz"
+    },
+    {
+      "name": "05_paradigma",
+      "text": "Esas grabaciones se combinan y forman tu paradigma: el programa invisible que decide qué resultados ves en tu vida.",
+      "start": 30.18,
+      "end": 36.78,
+      "duration": 6.6,
+      "rate": "+8%",
+      "pitch": "+2Hz"
+    },
+    {
+      "name": "06_loop",
+      "text": "Si ese programa es limitante, repites los mismos resultados... como un disco rayado que nunca cambia de canción.",
+      "start": 37.23,
+      "end": 44.0,
+      "duration": 6.77,
+      "rate": "+6%",
+      "pitch": "+2Hz"
+    },
+    {
+      "name": "07_reprograma",
+      "text": "La buena noticia: los programas se pueden reescribir. Una imagen nueva, repetida, reemplaza la grabación vieja.",
+      "start": 44.45,
+      "end": 52.51,
+      "duration": 8.06,
+      "rate": "+8%",
+      "pitch": "+4Hz"
+    },
+    {
+      "name": "08_cierre",
+      "text": "Entonces... qué programa estás repitiendo hoy? Y estás dispuesto a cambiarlo?",
+      "start": 52.96,
+      "end": 59.25,
+      "duration": 6.29,
+      "rate": "-2%",
+      "pitch": "+6Hz"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "coldopen",
+      "start": 0.0,
+      "end": 8.14
+    },
+    {
+      "id": 2,
+      "name": "proctor",
+      "start": 8.14,
+      "end": 14.52
+    },
+    {
+      "id": 3,
+      "name": "mentes",
+      "start": 14.52,
+      "end": 24.04
+    },
+    {
+      "id": 4,
+      "name": "entrada",
+      "start": 24.04,
+      "end": 30.18
+    },
+    {
+      "id": 5,
+      "name": "paradigma",
+      "start": 30.18,
+      "end": 37.23
+    },
+    {
+      "id": 6,
+      "name": "loop",
+      "start": 37.23,
+      "end": 44.45
+    },
+    {
+      "id": 7,
+      "name": "reprograma",
+      "start": 44.45,
+      "end": 52.96
+    },
+    {
+      "id": 8,
+      "name": "cierre",
+      "start": 52.96,
+      "end": 59.65
+    },
+    {
+      "id": 9,
+      "name": "tarjeta_final",
+      "start": 59.65,
+      "end": 70.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.34,
+      "end": 1.824,
+      "lines": [
+        [
+          {
+            "text": "¿Y",
+            "key": "Y",
+            "t0": 0.4,
+            "t1": 0.586
+          },
+          {
+            "text": "si",
+            "key": "SI",
+            "t0": 0.599,
+            "t1": 0.732
+          },
+          {
+            "text": "te",
+            "key": "TE",
+            "t0": 0.746,
+            "t1": 0.852
+          },
+          {
+            "text": "dijera",
+            "key": "DIJERA",
+            "t0": 0.865,
+            "t1": 1.291
+          },
+          {
+            "text": "que...",
+            "key": "QUE",
+            "t0": 1.304,
+            "t1": 1.544
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.922,
+      "end": 3.571,
+      "lines": [
+        [
+          {
+            "text": "lo",
+            "key": "LO",
+            "t0": 1.982,
+            "t1": 2.089
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 2.102,
+            "t1": 2.222
+          },
+          {
+            "text": "ves",
+            "key": "VES",
+            "t0": 2.235,
+            "t1": 2.435
+          },
+          {
+            "text": "no",
+            "key": "NO",
+            "t0": 2.448,
+            "t1": 2.607
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 2.621,
+            "t1": 2.727
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 2.74,
+            "t1": 2.833
+          },
+          {
+            "text": "realidad...",
+            "key": "REALIDAD",
+            "t0": 2.847,
+            "t1": 3.392
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.611,
+      "end": 4.874,
+      "lines": [
+        [
+          {
+            "text": "sino",
+            "key": "SINO",
+            "t0": 3.671,
+            "t1": 3.924
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 3.937,
+            "t1": 4.017
+          },
+          {
+            "text": "interpretación",
+            "key": "INTERPRETACIÓN",
+            "t0": 4.03,
+            "t1": 4.735
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 4.748,
+            "t1": 4.828
+          },
+          {
+            "text": "un",
+            "key": "UN",
+            "t0": 4.841,
+            "t1": 4.961
+          }
+        ]
+      ]
+    },
+    {
+      "start": 4.914,
+      "end": 7.036,
+      "lines": [
+        [
+          {
+            "text": "programa",
+            "key": "PROGRAMA",
+            "t0": 4.974,
+            "t1": 5.427
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 5.44,
+            "t1": 5.546
+          },
+          {
+            "text": "ni",
+            "key": "NI",
+            "t0": 5.56,
+            "t1": 5.679
+          }
+        ],
+        [
+          {
+            "text": "siquiera",
+            "key": "SIQUIERA",
+            "t0": 5.693,
+            "t1": 6.025
+          },
+          {
+            "text": "conoces?",
+            "key": "CONOCES",
+            "t0": 6.038,
+            "t1": 6.756
+          }
+        ]
+      ]
+    },
+    {
+      "start": 8.18,
+      "end": 10.065000000000001,
+      "lines": [
+        [
+          {
+            "text": "Eso",
+            "key": "ESO",
+            "t0": 8.24,
+            "t1": 8.565
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 8.577,
+            "t1": 8.677
+          },
+          {
+            "text": "lo",
+            "key": "LO",
+            "t0": 8.69,
+            "t1": 8.777
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 8.79,
+            "t1": 8.89
+          }
+        ],
+        [
+          {
+            "text": "enseña",
+            "key": "ENSEÑA",
+            "t0": 8.902,
+            "t1": 9.265
+          },
+          {
+            "text": "Bob",
+            "key": "BOB",
+            "t0": 9.277,
+            "t1": 9.477
+          },
+          {
+            "text": "Proctor:",
+            "key": "PROCTOR",
+            "t0": 9.49,
+            "t1": 9.94
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.105,
+      "end": 12.065000000000001,
+      "lines": [
+        [
+          {
+            "text": "tu",
+            "key": "TU",
+            "t0": 10.165,
+            "t1": 10.252
+          },
+          {
+            "text": "realidad",
+            "key": "REALIDAD",
+            "t0": 10.265,
+            "t1": 10.665
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 10.677,
+            "t1": 10.765
+          },
+          {
+            "text": "escribe",
+            "key": "ESCRIBE",
+            "t0": 10.777,
+            "t1": 11.165
+          }
+        ],
+        [
+          {
+            "text": "tu",
+            "key": "TU",
+            "t0": 11.177,
+            "t1": 11.29
+          },
+          {
+            "text": "paradigma...",
+            "key": "PARADIGMA",
+            "t0": 11.302,
+            "t1": 11.877
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.105,
+      "end": 13.47,
+      "lines": [
+        [
+          {
+            "text": "no",
+            "key": "NO",
+            "t0": 12.165,
+            "t1": 12.265
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 12.277,
+            "t1": 12.352
+          },
+          {
+            "text": "mundo",
+            "key": "MUNDO",
+            "t0": 12.365,
+            "t1": 12.602
+          },
+          {
+            "text": "exterior.",
+            "key": "EXTERIOR",
+            "t0": 12.615,
+            "t1": 13.19
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.56,
+      "end": 16.268,
+      "lines": [
+        [
+          {
+            "text": "Tu",
+            "key": "TU",
+            "t0": 14.62,
+            "t1": 14.794
+          },
+          {
+            "text": "consciente",
+            "key": "CONSCIENTE",
+            "t0": 14.805,
+            "t1": 15.303
+          }
+        ],
+        [
+          {
+            "text": "procesa",
+            "key": "PROCESA",
+            "t0": 15.314,
+            "t1": 15.743
+          },
+          {
+            "text": "solo",
+            "key": "SOLO",
+            "t0": 15.754,
+            "t1": 15.997
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 16.009,
+            "t1": 16.09
+          },
+          {
+            "text": "doce",
+            "key": "DOCE",
+            "t0": 16.101,
+            "t1": 16.356
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.308,
+      "end": 18.21,
+      "lines": [
+        [
+          {
+            "text": "por",
+            "key": "POR",
+            "t0": 16.368,
+            "t1": 16.53
+          },
+          {
+            "text": "ciento",
+            "key": "CIENTO",
+            "t0": 16.541,
+            "t1": 16.831
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 16.842,
+            "t1": 16.923
+          },
+          {
+            "text": "tus",
+            "key": "TUS",
+            "t0": 16.935,
+            "t1": 17.085
+          },
+          {
+            "text": "experiencias.",
+            "key": "EXPERIENCIAS",
+            "t0": 17.097,
+            "t1": 17.93
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.663,
+      "end": 19.977,
+      "lines": [
+        [
+          {
+            "text": "El",
+            "key": "EL",
+            "t0": 18.723,
+            "t1": 18.92
+          },
+          {
+            "text": "ochenta",
+            "key": "OCHENTA",
+            "t0": 18.932,
+            "t1": 19.267
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 19.279,
+            "t1": 19.348
+          },
+          {
+            "text": "ocho",
+            "key": "OCHO",
+            "t0": 19.36,
+            "t1": 19.58
+          },
+          {
+            "text": "por",
+            "key": "POR",
+            "t0": 19.591,
+            "t1": 19.765
+          },
+          {
+            "text": "ciento",
+            "key": "CIENTO",
+            "t0": 19.776,
+            "t1": 20.066
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.017,
+      "end": 21.795,
+      "lines": [
+        [
+          {
+            "text": "restante",
+            "key": "RESTANTE",
+            "t0": 20.077,
+            "t1": 20.54
+          },
+          {
+            "text": "vive",
+            "key": "VIVE",
+            "t0": 20.552,
+            "t1": 20.783
+          },
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 20.795,
+            "t1": 20.864
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 20.876,
+            "t1": 20.969
+          }
+        ],
+        [
+          {
+            "text": "subconsciente...",
+            "key": "SUBCONSCIENTE",
+            "t0": 20.98,
+            "t1": 21.698
+          }
+        ]
+      ]
+    },
+    {
+      "start": 21.835,
+      "end": 23.054,
+      "lines": [
+        [
+          {
+            "text": "sin",
+            "key": "SIN",
+            "t0": 21.895,
+            "t1": 22.068
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 22.08,
+            "t1": 22.149
+          },
+          {
+            "text": "lo",
+            "key": "LO",
+            "t0": 22.161,
+            "t1": 22.242
+          },
+          {
+            "text": "notes.",
+            "key": "NOTES",
+            "t0": 22.253,
+            "t1": 22.774
+          }
+        ]
+      ]
+    },
+    {
+      "start": 24.08,
+      "end": 26.366,
+      "lines": [
+        [
+          {
+            "text": "Cada",
+            "key": "CADA",
+            "t0": 24.14,
+            "t1": 24.429
+          },
+          {
+            "text": "pensamiento",
+            "key": "PENSAMIENTO",
+            "t0": 24.441,
+            "t1": 24.973
+          },
+          {
+            "text": "entra",
+            "key": "ENTRA",
+            "t0": 24.985,
+            "t1": 25.17
+          }
+        ],
+        [
+          {
+            "text": "como",
+            "key": "COMO",
+            "t0": 25.182,
+            "t1": 25.367
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 25.378,
+            "t1": 25.529
+          },
+          {
+            "text": "imagen,",
+            "key": "IMAGEN",
+            "t0": 25.54,
+            "t1": 25.969
+          },
+          {
+            "text": "baja",
+            "key": "BAJA",
+            "t0": 26.165,
+            "t1": 26.374
+          },
+          {
+            "text": "al",
+            "key": "AL",
+            "t0": 26.385,
+            "t1": 26.455
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.406,
+      "end": 28.056,
+      "lines": [
+        [
+          {
+            "text": "subconsciente",
+            "key": "SUBCONSCIENTE",
+            "t0": 26.466,
+            "t1": 27.08
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 27.091,
+            "t1": 27.149
+          }
+        ],
+        [
+          {
+            "text": "queda",
+            "key": "QUEDA",
+            "t0": 27.161,
+            "t1": 27.369
+          },
+          {
+            "text": "grabado",
+            "key": "GRABADO",
+            "t0": 27.381,
+            "t1": 27.716
+          },
+          {
+            "text": "ahí...",
+            "key": "AHÍ",
+            "t0": 27.728,
+            "t1": 27.936
+          }
+        ]
+      ]
+    },
+    {
+      "start": 28.096,
+      "end": 29.212,
+      "lines": [
+        [
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 28.156,
+            "t1": 28.307
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 28.318,
+            "t1": 28.376
+          },
+          {
+            "text": "otra",
+            "key": "OTRA",
+            "t0": 28.388,
+            "t1": 28.561
+          },
+          {
+            "text": "vez.",
+            "key": "VEZ",
+            "t0": 28.573,
+            "t1": 28.932
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.22,
+      "end": 32.79,
+      "lines": [
+        [
+          {
+            "text": "Esas",
+            "key": "ESAS",
+            "t0": 30.28,
+            "t1": 30.592
+          },
+          {
+            "text": "grabaciones",
+            "key": "GRABACIONES",
+            "t0": 30.604,
+            "t1": 31.079
+          },
+          {
+            "text": "se",
+            "key": "SE",
+            "t0": 31.09,
+            "t1": 31.171
+          },
+          {
+            "text": "combinan",
+            "key": "COMBINAN",
+            "t0": 31.183,
+            "t1": 31.576
+          }
+        ],
+        [
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 31.588,
+            "t1": 31.634
+          },
+          {
+            "text": "forman",
+            "key": "FORMAN",
+            "t0": 31.646,
+            "t1": 31.958
+          },
+          {
+            "text": "tu",
+            "key": "TU",
+            "t0": 31.97,
+            "t1": 32.051
+          },
+          {
+            "text": "paradigma:",
+            "key": "PARADIGMA",
+            "t0": 32.062,
+            "t1": 32.595
+          }
+        ]
+      ]
+    },
+    {
+      "start": 32.83,
+      "end": 34.341,
+      "lines": [
+        [
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 32.89,
+            "t1": 33.098
+          },
+          {
+            "text": "programa",
+            "key": "PROGRAMA",
+            "t0": 33.11,
+            "t1": 33.469
+          }
+        ],
+        [
+          {
+            "text": "invisible",
+            "key": "INVISIBLE",
+            "t0": 33.48,
+            "t1": 33.955
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 33.967,
+            "t1": 34.071
+          },
+          {
+            "text": "decide",
+            "key": "DECIDE",
+            "t0": 34.082,
+            "t1": 34.43
+          }
+        ]
+      ]
+    },
+    {
+      "start": 34.381,
+      "end": 36.26,
+      "lines": [
+        [
+          {
+            "text": "qué",
+            "key": "QUÉ",
+            "t0": 34.441,
+            "t1": 34.545
+          },
+          {
+            "text": "resultados",
+            "key": "RESULTADOS",
+            "t0": 34.557,
+            "t1": 35.112
+          },
+          {
+            "text": "ves",
+            "key": "VES",
+            "t0": 35.124,
+            "t1": 35.321
+          },
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 35.332,
+            "t1": 35.425
+          },
+          {
+            "text": "tu",
+            "key": "TU",
+            "t0": 35.436,
+            "t1": 35.529
+          },
+          {
+            "text": "vida.",
+            "key": "VIDA",
+            "t0": 35.541,
+            "t1": 35.98
+          }
+        ]
+      ]
+    },
+    {
+      "start": 37.27,
+      "end": 40.709,
+      "lines": [
+        [
+          {
+            "text": "Si",
+            "key": "SI",
+            "t0": 37.33,
+            "t1": 37.578
+          },
+          {
+            "text": "ese",
+            "key": "ESE",
+            "t0": 37.589,
+            "t1": 37.754
+          },
+          {
+            "text": "programa",
+            "key": "PROGRAMA",
+            "t0": 37.766,
+            "t1": 38.203
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 38.214,
+            "t1": 38.332
+          },
+          {
+            "text": "limitante,",
+            "key": "LIMITANTE",
+            "t0": 38.344,
+            "t1": 38.898
+          }
+        ],
+        [
+          {
+            "text": "repites",
+            "key": "REPITES",
+            "t0": 39.122,
+            "t1": 39.535
+          },
+          {
+            "text": "los",
+            "key": "LOS",
+            "t0": 39.547,
+            "t1": 39.7
+          },
+          {
+            "text": "mismos",
+            "key": "MISMOS",
+            "t0": 39.712,
+            "t1": 39.995
+          },
+          {
+            "text": "resultados...",
+            "key": "RESULTADOS",
+            "t0": 40.007,
+            "t1": 40.62
+          }
+        ]
+      ]
+    },
+    {
+      "start": 40.749,
+      "end": 43.447,
+      "lines": [
+        [
+          {
+            "text": "como",
+            "key": "COMO",
+            "t0": 40.809,
+            "t1": 41.009
+          },
+          {
+            "text": "un",
+            "key": "UN",
+            "t0": 41.021,
+            "t1": 41.127
+          },
+          {
+            "text": "disco",
+            "key": "DISCO",
+            "t0": 41.139,
+            "t1": 41.422
+          },
+          {
+            "text": "rayado",
+            "key": "RAYADO",
+            "t0": 41.434,
+            "t1": 41.799
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 41.811,
+            "t1": 41.929
+          }
+        ],
+        [
+          {
+            "text": "nunca",
+            "key": "NUNCA",
+            "t0": 41.941,
+            "t1": 42.212
+          },
+          {
+            "text": "cambia",
+            "key": "CAMBIA",
+            "t0": 42.224,
+            "t1": 42.495
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 42.507,
+            "t1": 42.566
+          },
+          {
+            "text": "canción.",
+            "key": "CANCIÓN",
+            "t0": 42.578,
+            "t1": 43.167
+          }
+        ]
+      ]
+    },
+    {
+      "start": 44.488,
+      "end": 45.582,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA",
+            "t0": 44.548,
+            "t1": 44.745
+          },
+          {
+            "text": "buena",
+            "key": "BUENA",
+            "t0": 44.757,
+            "t1": 44.953
+          },
+          {
+            "text": "noticia:",
+            "key": "NOTICIA",
+            "t0": 44.965,
+            "t1": 45.428
+          }
+        ]
+      ]
+    },
+    {
+      "start": 45.622,
+      "end": 47.641,
+      "lines": [
+        [
+          {
+            "text": "los",
+            "key": "LOS",
+            "t0": 45.682,
+            "t1": 45.821
+          },
+          {
+            "text": "programas",
+            "key": "PROGRAMAS",
+            "t0": 45.833,
+            "t1": 46.261
+          },
+          {
+            "text": "se",
+            "key": "SE",
+            "t0": 46.273,
+            "t1": 46.388
+          }
+        ],
+        [
+          {
+            "text": "pueden",
+            "key": "PUEDEN",
+            "t0": 46.4,
+            "t1": 46.689
+          },
+          {
+            "text": "reescribir.",
+            "key": "REESCRIBIR",
+            "t0": 46.701,
+            "t1": 47.361
+          }
+        ]
+      ]
+    },
+    {
+      "start": 48.096,
+      "end": 51.977,
+      "lines": [
+        [
+          {
+            "text": "Una",
+            "key": "UNA",
+            "t0": 48.156,
+            "t1": 48.41
+          },
+          {
+            "text": "imagen",
+            "key": "IMAGEN",
+            "t0": 48.422,
+            "t1": 48.757
+          },
+          {
+            "text": "nueva,",
+            "key": "NUEVA",
+            "t0": 48.769,
+            "t1": 49.058
+          },
+          {
+            "text": "repetida,",
+            "key": "REPETIDA",
+            "t0": 49.29,
+            "t1": 49.834
+          }
+        ],
+        [
+          {
+            "text": "reemplaza",
+            "key": "REEMPLAZA",
+            "t0": 50.146,
+            "t1": 50.679
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 50.69,
+            "t1": 50.76
+          },
+          {
+            "text": "grabación",
+            "key": "GRABACIÓN",
+            "t0": 50.771,
+            "t1": 51.2
+          },
+          {
+            "text": "vieja.",
+            "key": "VIEJA",
+            "t0": 51.211,
+            "t1": 51.697
+          }
+        ]
+      ]
+    },
+    {
+      "start": 53.001,
+      "end": 56.032,
+      "lines": [
+        [
+          {
+            "text": "Entonces...",
+            "key": "ENTONCES",
+            "t0": 53.061,
+            "t1": 53.775
+          },
+          {
+            "text": "¿qué",
+            "key": "QUÉ",
+            "t0": 54.03,
+            "t1": 54.145
+          },
+          {
+            "text": "programa",
+            "key": "PROGRAMA",
+            "t0": 54.157,
+            "t1": 54.578
+          }
+        ],
+        [
+          {
+            "text": "estás",
+            "key": "ESTÁS",
+            "t0": 54.591,
+            "t1": 54.846
+          },
+          {
+            "text": "repitiendo",
+            "key": "REPITIENDO",
+            "t0": 54.859,
+            "t1": 55.395
+          },
+          {
+            "text": "hoy?",
+            "key": "HOY",
+            "t0": 55.407,
+            "t1": 55.752
+          }
+        ]
+      ]
+    },
+    {
+      "start": 56.573,
+      "end": 58.635,
+      "lines": [
+        [
+          {
+            "text": "Y",
+            "key": "Y",
+            "t0": 56.633,
+            "t1": 56.812
+          },
+          {
+            "text": "estás",
+            "key": "ESTÁS",
+            "t0": 56.824,
+            "t1": 57.118
+          },
+          {
+            "text": "dispuesto",
+            "key": "DISPUESTO",
+            "t0": 57.13,
+            "t1": 57.59
+          },
+          {
+            "text": "a",
+            "key": "A",
+            "t0": 57.602,
+            "t1": 57.628
+          },
+          {
+            "text": "cambiarlo?",
+            "key": "CAMBIARLO",
+            "t0": 57.641,
+            "t1": 58.355
+          }
+        ]
+      ]
+    }
+  ],
+  "keyword_events": [
+    {
+      "t": 2.847,
+      "seg": "01_coldopen",
+      "key": "REALIDAD",
+      "word": "realidad..."
+    },
+    {
+      "t": 4.03,
+      "seg": "01_coldopen",
+      "key": "INTERPRETACIÓN",
+      "word": "interpretación"
+    },
+    {
+      "t": 4.974,
+      "seg": "01_coldopen",
+      "key": "PROGRAMA",
+      "word": "programa"
+    },
+    {
+      "t": 9.49,
+      "seg": "02_proctor",
+      "key": "BOB PROCTOR",
+      "word": "Proctor:"
+    },
+    {
+      "t": 11.302,
+      "seg": "02_proctor",
+      "key": "PARADIGMA",
+      "word": "paradigma..."
+    },
+    {
+      "t": 14.805,
+      "seg": "03_mentes",
+      "key": "CONSCIENTE",
+      "word": "consciente"
+    },
+    {
+      "t": 16.101,
+      "seg": "03_mentes",
+      "key": "12%",
+      "word": "doce"
+    },
+    {
+      "t": 18.932,
+      "seg": "03_mentes",
+      "key": "88%",
+      "word": "ochenta"
+    },
+    {
+      "t": 20.98,
+      "seg": "03_mentes",
+      "key": "SUBCONSCIENTE",
+      "word": "subconsciente..."
+    },
+    {
+      "t": 25.54,
+      "seg": "04_entrada",
+      "key": "IMAGEN",
+      "word": "imagen,"
+    },
+    {
+      "t": 26.466,
+      "seg": "04_entrada",
+      "key": "SUBCONSCIENTE",
+      "word": "subconsciente"
+    },
+    {
+      "t": 27.381,
+      "seg": "04_entrada",
+      "key": "GRABADO",
+      "word": "grabado"
+    },
+    {
+      "t": 31.183,
+      "seg": "05_paradigma",
+      "key": "COMBINAN",
+      "word": "combinan"
+    },
+    {
+      "t": 32.062,
+      "seg": "05_paradigma",
+      "key": "PARADIGMA",
+      "word": "paradigma:"
+    },
+    {
+      "t": 33.11,
+      "seg": "05_paradigma",
+      "key": "PROGRAMA",
+      "word": "programa"
+    },
+    {
+      "t": 34.557,
+      "seg": "05_paradigma",
+      "key": "RESULTADOS",
+      "word": "resultados"
+    },
+    {
+      "t": 38.344,
+      "seg": "06_loop",
+      "key": "LIMITANTE",
+      "word": "limitante,"
+    },
+    {
+      "t": 40.007,
+      "seg": "06_loop",
+      "key": "RESULTADOS",
+      "word": "resultados..."
+    },
+    {
+      "t": 41.139,
+      "seg": "06_loop",
+      "key": "DISCO RAYADO",
+      "word": "disco"
+    },
+    {
+      "t": 46.701,
+      "seg": "07_reprograma",
+      "key": "REESCRIBIR",
+      "word": "reescribir."
+    },
+    {
+      "t": 50.146,
+      "seg": "07_reprograma",
+      "key": "REEMPLAZA",
+      "word": "reemplaza"
+    },
+    {
+      "t": 54.157,
+      "seg": "08_cierre",
+      "key": "PROGRAMA",
+      "word": "programa"
+    },
+    {
+      "t": 57.641,
+      "seg": "08_cierre",
+      "key": "CAMBIARLO",
+      "word": "cambiarlo?"
+    }
+  ],
+  "keyword_colors": {
+    "PARADIGMA": "violet",
+    "CONSCIENTE": "cyan",
+    "SUBCONSCIENTE": "violet",
+    "IMAGEN": "cyan",
+    "GRABADO": "violet",
+    "PROGRAMA": "cyan",
+    "RESULTADOS": "cyan",
+    "LIMITANTE": "violet",
+    "REALIDAD": "violet",
+    "REESCRIBIR": "cyan",
+    "REEMPLAZA": "cyan",
+    "CAMBIARLO": "cyan"
+  },
+  "narration_end": 59.25,
+  "final_card_start": 59.65,
+  "final_card": {
+    "kicker": "SEGÚN BOB PROCTOR",
+    "title": "¿QUÉ PROGRAMA ESTÁS REPITIENDO?",
+    "subtitle": "Reescribirlo cambia tus resultados"
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "01_coldopen",
+    "text": "Y si te dijera que... lo que ves no es la realidad... sino la interpretación de un programa que ni siquiera conoces?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_01_coldopen.mp3",
+    "rate": "-6%",
+    "pitch": "+8Hz"
+  },
+  {
+    "name": "02_proctor",
+    "text": "Eso es lo que enseña Bob Proctor: tu realidad la escribe tu paradigma... no el mundo exterior.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_02_proctor.mp3",
+    "rate": "+0%",
+    "pitch": "+4Hz"
+  },
+  {
+    "name": "03_mentes",
+    "text": "Tu consciente procesa solo el doce por ciento de tus experiencias. El ochenta y ocho por ciento restante vive en el subconsciente... sin que lo notes.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_03_mentes.mp3",
+    "rate": "+8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "name": "04_entrada",
+    "text": "Cada pensamiento entra como una imagen, baja al subconsciente y queda grabado ahí... una y otra vez.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_04_entrada.mp3",
+    "rate": "+8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "name": "05_paradigma",
+    "text": "Esas grabaciones se combinan y forman tu paradigma: el programa invisible que decide qué resultados ves en tu vida.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_05_paradigma.mp3",
+    "rate": "+8%",
+    "pitch": "+2Hz"
+  },
+  {
+    "name": "06_loop",
+    "text": "Si ese programa es limitante, repites los mismos resultados... como un disco rayado que nunca cambia de canción.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_06_loop.mp3",
+    "rate": "+6%",
+    "pitch": "+2Hz"
+  },
+  {
+    "name": "07_reprograma",
+    "text": "La buena noticia: los programas se pueden reescribir. Una imagen nueva, repetida, reemplaza la grabación vieja.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_07_reprograma.mp3",
+    "rate": "+8%",
+    "pitch": "+4Hz"
+  },
+  {
+    "name": "08_cierre",
+    "text": "Entonces... qué programa estás repitiendo hoy? Y estás dispuesto a cambiarlo?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/PARADIGMA_VIRAL/proyecto/../audio/narr_08_cierre.mp3",
+    "rate": "-2%",
+    "pitch": "+6Hz"
+  }
+]
