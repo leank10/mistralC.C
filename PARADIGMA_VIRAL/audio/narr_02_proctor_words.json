@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Eso",
+    "offset": 0.1,
+    "duration": 0.325
+  },
+  {
+    "text": "es",
+    "offset": 0.4375,
+    "duration": 0.1
+  },
+  {
+    "text": "lo",
+    "offset": 0.55,
+    "duration": 0.0875
+  },
+  {
+    "text": "que",
+    "offset": 0.65,
+    "duration": 0.1
+  },
+  {
+    "text": "enseña",
+    "offset": 0.7625,
+    "duration": 0.3625
+  },
+  {
+    "text": "Bob",
+    "offset": 1.1375,
+    "duration": 0.2
+  },
+  {
+    "text": "Proctor",
+    "offset": 1.35,
+    "duration": 0.45
+  },
+  {
+    "text": "tu",
+    "offset": 2.025,
+    "duration": 0.0875
+  },
+  {
+    "text": "realidad",
+    "offset": 2.125,
+    "duration": 0.4
+  },
+  {
+    "text": "la",
+    "offset": 2.5375,
+    "duration": 0.0875
+  },
+  {
+    "text": "escribe",
+    "offset": 2.6375,
+    "duration": 0.3875
+  },
+  {
+    "text": "tu",
+    "offset": 3.0375,
+    "duration": 0.1125
+  },
+  {
+    "text": "paradigma",
+    "offset": 3.1625,
+    "duration": 0.575
+  },
+  {
+    "text": "no",
+    "offset": 4.025,
+    "duration": 0.1
+  },
+  {
+    "text": "el",
+    "offset": 4.1375,
+    "duration": 0.075
+  },
+  {
+    "text": "mundo",
+    "offset": 4.225,
+    "duration": 0.2375
+  },
+  {
+    "text": "exterior",
+    "offset": 4.475,
+    "duration": 0.575
+  }
+]
