@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "Y si te dijera que todo tiene energía... y que la frecuencia lo explica?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/ENERGIA_FRECUENCIA/proyecto/../audio/narr_01_gancho.mp3",
+    "rate": "+8%"
+  },
+  {
+    "name": "02_frecuencia",
+    "text": "En física, la frecuencia es una magnitud medible: oscilaciones por segundo de una onda. La energía de un fotón es proporcional: E igual a h por frecuencia.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/ENERGIA_FRECUENCIA/proyecto/../audio/narr_02_frecuencia.mp3",
+    "rate": "+14%"
+  },
+  {
+    "name": "03_ley",
+    "text": "La ley de atracción es una creencia espiritual: propone que tus pensamientos atraen experiencias. Es una metáfora... no un hecho científico demostrado.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/ENERGIA_FRECUENCIA/proyecto/../audio/narr_03_ley.mp3",
+    "rate": "+14%"
+  },
+  {
+    "name": "04_vibraciones",
+    "text": "Hablar de vibraciones altas o bajas es un símbolo de tu estado de ánimo... no una medición física.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/ENERGIA_FRECUENCIA/proyecto/../audio/narr_04_vibraciones.mp3",
+    "rate": "+14%"
+  },
+  {
+    "name": "05_nota",
+    "text": "En resumen: la frecuencia es ciencia. La ley de atracción, una creencia espiritual. Cada una en su lugar.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/ENERGIA_FRECUENCIA/proyecto/../audio/narr_05_nota.mp3",
+    "rate": "+12%"
+  },
+  {
+    "name": "06_cierre",
+    "text": "Qué eliges creer... y por qué?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PROYECTOS/ENERGIA_FRECUENCIA/proyecto/../audio/narr_06_cierre.mp3",
+    "rate": "+8%"
+  }
+]

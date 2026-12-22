@@ -1,0 +1,903 @@
+{
+  "fps": 30,
+  "total_duration": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_gancho",
+      "text": "Y si te dijera que todo tiene energía... y que la frecuencia lo explica?",
+      "start": 0.3,
+      "end": 4.74,
+      "duration": 4.44,
+      "rate": "+8%"
+    },
+    {
+      "name": "02_frecuencia",
+      "text": "En física, la frecuencia es una magnitud medible: oscilaciones por segundo de una onda. La energía de un fotón es proporcional: E igual a h por frecuencia.",
+      "start": 5.14,
+      "end": 14.45,
+      "duration": 9.31,
+      "rate": "+14%"
+    },
+    {
+      "name": "03_ley",
+      "text": "La ley de atracción es una creencia espiritual: propone que tus pensamientos atraen experiencias. Es una metáfora... no un hecho científico demostrado.",
+      "start": 14.85,
+      "end": 23.68,
+      "duration": 8.83,
+      "rate": "+14%"
+    },
+    {
+      "name": "04_vibraciones",
+      "text": "Hablar de vibraciones altas o bajas es un símbolo de tu estado de ánimo... no una medición física.",
+      "start": 24.08,
+      "end": 29.55,
+      "duration": 5.47,
+      "rate": "+14%"
+    },
+    {
+      "name": "05_nota",
+      "text": "En resumen: la frecuencia es ciencia. La ley de atracción, una creencia espiritual. Cada una en su lugar.",
+      "start": 29.95,
+      "end": 37.92,
+      "duration": 7.97,
+      "rate": "+12%"
+    },
+    {
+      "name": "06_cierre",
+      "text": "Qué eliges creer... y por qué?",
+      "start": 38.32,
+      "end": 40.82,
+      "duration": 2.5,
+      "rate": "+8%"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "gancho",
+      "start": 0.0,
+      "end": 5.14
+    },
+    {
+      "id": 2,
+      "name": "frecuencia",
+      "start": 5.14,
+      "end": 14.85
+    },
+    {
+      "id": 3,
+      "name": "ley",
+      "start": 14.85,
+      "end": 24.08
+    },
+    {
+      "id": 4,
+      "name": "vibraciones",
+      "start": 24.08,
+      "end": 29.95
+    },
+    {
+      "id": 5,
+      "name": "nota",
+      "start": 29.95,
+      "end": 38.32
+    },
+    {
+      "id": 6,
+      "name": "cierre",
+      "start": 38.32,
+      "end": 41.17
+    },
+    {
+      "id": 7,
+      "name": "tarjeta_final",
+      "start": 41.17,
+      "end": 45.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.34,
+      "end": 2.476,
+      "lines": [
+        [
+          {
+            "text": "¿Y",
+            "key": "Y",
+            "t0": 0.4,
+            "t1": 0.562
+          },
+          {
+            "text": "si",
+            "key": "SI",
+            "t0": 0.574,
+            "t1": 0.689
+          },
+          {
+            "text": "te",
+            "key": "TE",
+            "t0": 0.701,
+            "t1": 0.793
+          },
+          {
+            "text": "dijera",
+            "key": "DIJERA",
+            "t0": 0.805,
+            "t1": 1.152
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 1.164,
+            "t1": 1.291
+          }
+        ],
+        [
+          {
+            "text": "todo",
+            "key": "TODO",
+            "t0": 1.303,
+            "t1": 1.534
+          },
+          {
+            "text": "tiene",
+            "key": "TIENE",
+            "t0": 1.546,
+            "t1": 1.766
+          },
+          {
+            "text": "energía...",
+            "key": "ENERGÍA",
+            "t0": 1.777,
+            "t1": 2.31
+          }
+        ]
+      ]
+    },
+    {
+      "start": 2.516,
+      "end": 4.21,
+      "lines": [
+        [
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 2.576,
+            "t1": 2.611
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 2.622,
+            "t1": 2.715
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 2.726,
+            "t1": 2.807
+          },
+          {
+            "text": "frecuencia",
+            "key": "FRECUENCIA",
+            "t0": 2.819,
+            "t1": 3.27
+          },
+          {
+            "text": "lo",
+            "key": "LO",
+            "t0": 3.282,
+            "t1": 3.34
+          },
+          {
+            "text": "explica?",
+            "key": "EXPLICA",
+            "t0": 3.351,
+            "t1": 3.93
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.177,
+      "end": 7.769,
+      "lines": [
+        [
+          {
+            "text": "En",
+            "key": "EN",
+            "t0": 5.237,
+            "t1": 5.456
+          },
+          {
+            "text": "física,",
+            "key": "FÍSICA",
+            "t0": 5.467,
+            "t1": 5.884
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 6.103,
+            "t1": 6.18
+          },
+          {
+            "text": "frecuencia",
+            "key": "FRECUENCIA",
+            "t0": 6.191,
+            "t1": 6.619
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 6.629,
+            "t1": 6.728
+          }
+        ],
+        [
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 6.739,
+            "t1": 6.871
+          },
+          {
+            "text": "magnitud",
+            "key": "MAGNITUD",
+            "t0": 6.882,
+            "t1": 7.265
+          },
+          {
+            "text": "medible:",
+            "key": "MEDIBLE",
+            "t0": 7.276,
+            "t1": 7.671
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.809,
+      "end": 9.903,
+      "lines": [
+        [
+          {
+            "text": "oscilaciones",
+            "key": "OSCILACIONES",
+            "t0": 7.869,
+            "t1": 8.428
+          },
+          {
+            "text": "por",
+            "key": "POR",
+            "t0": 8.439,
+            "t1": 8.57
+          }
+        ],
+        [
+          {
+            "text": "segundo",
+            "key": "SEGUNDO",
+            "t0": 8.581,
+            "t1": 8.91
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 8.921,
+            "t1": 9.009
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 9.02,
+            "t1": 9.195
+          },
+          {
+            "text": "onda.",
+            "key": "ONDA",
+            "t0": 9.206,
+            "t1": 9.623
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.316,
+      "end": 12.217,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA",
+            "t0": 10.376,
+            "t1": 10.585
+          },
+          {
+            "text": "energía",
+            "key": "ENERGÍA",
+            "t0": 10.596,
+            "t1": 10.947
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 10.958,
+            "t1": 11.023
+          },
+          {
+            "text": "un",
+            "key": "UN",
+            "t0": 11.034,
+            "t1": 11.133
+          }
+        ],
+        [
+          {
+            "text": "fotón",
+            "key": "FOTÓN",
+            "t0": 11.144,
+            "t1": 11.44
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 11.451,
+            "t1": 11.55
+          },
+          {
+            "text": "proporcional:",
+            "key": "PROPORCIONAL",
+            "t0": 11.561,
+            "t1": 12.142
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.257,
+      "end": 13.979,
+      "lines": [
+        [
+          {
+            "text": "E",
+            "key": "E",
+            "t0": 12.317,
+            "t1": 12.339
+          },
+          {
+            "text": "igual",
+            "key": "IGUAL",
+            "t0": 12.35,
+            "t1": 12.602
+          },
+          {
+            "text": "a",
+            "key": "A",
+            "t0": 12.613,
+            "t1": 12.657
+          },
+          {
+            "text": "h",
+            "key": "H",
+            "t0": 12.668,
+            "t1": 12.887
+          },
+          {
+            "text": "por",
+            "key": "POR",
+            "t0": 12.898,
+            "t1": 13.03
+          },
+          {
+            "text": "frecuencia.",
+            "key": "FRECUENCIA",
+            "t0": 13.041,
+            "t1": 13.699
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.887,
+      "end": 17.172,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA",
+            "t0": 14.947,
+            "t1": 15.144
+          },
+          {
+            "text": "ley",
+            "key": "LEY",
+            "t0": 15.155,
+            "t1": 15.298
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 15.309,
+            "t1": 15.364
+          },
+          {
+            "text": "atracción",
+            "key": "ATRACCIÓN",
+            "t0": 15.375,
+            "t1": 15.813
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 15.824,
+            "t1": 15.934
+          }
+        ],
+        [
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 15.945,
+            "t1": 16.076
+          },
+          {
+            "text": "creencia",
+            "key": "CREENCIA",
+            "t0": 16.087,
+            "t1": 16.46
+          },
+          {
+            "text": "espiritual:",
+            "key": "ESPIRITUAL",
+            "t0": 16.471,
+            "t1": 17.052
+          }
+        ]
+      ]
+    },
+    {
+      "start": 17.212,
+      "end": 19.821,
+      "lines": [
+        [
+          {
+            "text": "propone",
+            "key": "PROPONE",
+            "t0": 17.272,
+            "t1": 17.611
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 17.622,
+            "t1": 17.732
+          },
+          {
+            "text": "tus",
+            "key": "TUS",
+            "t0": 17.743,
+            "t1": 17.897
+          },
+          {
+            "text": "pensamientos",
+            "key": "PENSAMIENTOS",
+            "t0": 17.907,
+            "t1": 18.456
+          }
+        ],
+        [
+          {
+            "text": "atraen",
+            "key": "ATRAEN",
+            "t0": 18.467,
+            "t1": 18.752
+          },
+          {
+            "text": "experiencias.",
+            "key": "EXPERIENCIAS",
+            "t0": 18.763,
+            "t1": 19.541
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.232,
+      "end": 21.277,
+      "lines": [
+        [
+          {
+            "text": "Es",
+            "key": "ES",
+            "t0": 20.292,
+            "t1": 20.5
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 20.511,
+            "t1": 20.643
+          },
+          {
+            "text": "metáfora...",
+            "key": "METÁFORA",
+            "t0": 20.654,
+            "t1": 21.147
+          }
+        ]
+      ]
+    },
+    {
+      "start": 21.317,
+      "end": 23.203,
+      "lines": [
+        [
+          {
+            "text": "no",
+            "key": "NO",
+            "t0": 21.377,
+            "t1": 21.465
+          },
+          {
+            "text": "un",
+            "key": "UN",
+            "t0": 21.476,
+            "t1": 21.586
+          },
+          {
+            "text": "hecho",
+            "key": "HECHO",
+            "t0": 21.597,
+            "t1": 21.772
+          },
+          {
+            "text": "científico",
+            "key": "CIENTÍFICO",
+            "t0": 21.783,
+            "t1": 22.265
+          }
+        ],
+        [
+          {
+            "text": "demostrado.",
+            "key": "DEMOSTRADO",
+            "t0": 22.276,
+            "t1": 22.923
+          }
+        ]
+      ]
+    },
+    {
+      "start": 24.12,
+      "end": 26.580000000000002,
+      "lines": [
+        [
+          {
+            "text": "Hablar",
+            "key": "HABLAR",
+            "t0": 24.18,
+            "t1": 24.52
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 24.531,
+            "t1": 24.597
+          },
+          {
+            "text": "vibraciones",
+            "key": "VIBRACIONES",
+            "t0": 24.608,
+            "t1": 25.145
+          },
+          {
+            "text": "altas",
+            "key": "ALTAS",
+            "t0": 25.156,
+            "t1": 25.463
+          }
+        ],
+        [
+          {
+            "text": "o",
+            "key": "O",
+            "t0": 25.474,
+            "t1": 25.507
+          },
+          {
+            "text": "bajas",
+            "key": "BAJAS",
+            "t0": 25.518,
+            "t1": 25.858
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 25.869,
+            "t1": 25.989
+          },
+          {
+            "text": "un",
+            "key": "UN",
+            "t0": 26.0,
+            "t1": 26.121
+          },
+          {
+            "text": "símbolo",
+            "key": "SÍMBOLO",
+            "t0": 26.132,
+            "t1": 26.45
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 26.461,
+            "t1": 26.559
+          },
+          {
+            "text": "tu",
+            "key": "TU",
+            "t0": 26.57,
+            "t1": 26.669
+          }
+        ]
+      ]
+    },
+    {
+      "start": 26.62,
+      "end": 27.523,
+      "lines": [
+        [
+          {
+            "text": "estado",
+            "key": "ESTADO",
+            "t0": 26.68,
+            "t1": 26.954
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 26.965,
+            "t1": 27.064
+          },
+          {
+            "text": "ánimo...",
+            "key": "ÁNIMO",
+            "t0": 27.075,
+            "t1": 27.371
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.563,
+      "end": 29.076,
+      "lines": [
+        [
+          {
+            "text": "no",
+            "key": "NO",
+            "t0": 27.623,
+            "t1": 27.7
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 27.711,
+            "t1": 27.853
+          },
+          {
+            "text": "medición",
+            "key": "MEDICIÓN",
+            "t0": 27.864,
+            "t1": 28.27
+          },
+          {
+            "text": "física.",
+            "key": "FÍSICA",
+            "t0": 28.281,
+            "t1": 28.796
+          }
+        ]
+      ]
+    },
+    {
+      "start": 29.987,
+      "end": 32.325,
+      "lines": [
+        [
+          {
+            "text": "En",
+            "key": "EN",
+            "t0": 30.047,
+            "t1": 30.248
+          },
+          {
+            "text": "resumen:",
+            "key": "RESUMEN",
+            "t0": 30.259,
+            "t1": 30.695
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 30.918,
+            "t1": 30.996
+          }
+        ],
+        [
+          {
+            "text": "frecuencia",
+            "key": "FRECUENCIA",
+            "t0": 31.007,
+            "t1": 31.42
+          },
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 31.431,
+            "t1": 31.532
+          },
+          {
+            "text": "ciencia.",
+            "key": "CIENCIA",
+            "t0": 31.543,
+            "t1": 32.045
+          }
+        ]
+      ]
+    },
+    {
+      "start": 32.75,
+      "end": 35.523,
+      "lines": [
+        [
+          {
+            "text": "La",
+            "key": "LA",
+            "t0": 32.81,
+            "t1": 33.011
+          },
+          {
+            "text": "ley",
+            "key": "LEY",
+            "t0": 33.022,
+            "t1": 33.178
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 33.189,
+            "t1": 33.245
+          },
+          {
+            "text": "atracción,",
+            "key": "ATRACCIÓN",
+            "t0": 33.256,
+            "t1": 33.758
+          }
+        ],
+        [
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 34.004,
+            "t1": 34.138
+          },
+          {
+            "text": "creencia",
+            "key": "CREENCIA",
+            "t0": 34.149,
+            "t1": 34.529
+          },
+          {
+            "text": "espiritual.",
+            "key": "ESPIRITUAL",
+            "t0": 34.54,
+            "t1": 35.243
+          }
+        ]
+      ]
+    },
+    {
+      "start": 35.953,
+      "end": 37.409,
+      "lines": [
+        [
+          {
+            "text": "Cada",
+            "key": "CADA",
+            "t0": 36.013,
+            "t1": 36.27
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 36.281,
+            "t1": 36.448
+          },
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 36.459,
+            "t1": 36.537
+          },
+          {
+            "text": "su",
+            "key": "SU",
+            "t0": 36.549,
+            "t1": 36.649
+          },
+          {
+            "text": "lugar.",
+            "key": "LUGAR",
+            "t0": 36.66,
+            "t1": 37.129
+          }
+        ]
+      ]
+    },
+    {
+      "start": 38.36,
+      "end": 39.408,
+      "lines": [
+        [
+          {
+            "text": "¿Qué",
+            "key": "QUÉ",
+            "t0": 38.42,
+            "t1": 38.628
+          },
+          {
+            "text": "eliges",
+            "key": "ELIGES",
+            "t0": 38.64,
+            "t1": 39.01
+          },
+          {
+            "text": "creer...",
+            "key": "CREER",
+            "t0": 39.022,
+            "t1": 39.323
+          }
+        ]
+      ]
+    },
+    {
+      "start": 39.448,
+      "end": 40.297,
+      "lines": [
+        [
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 39.508,
+            "t1": 39.543
+          },
+          {
+            "text": "por",
+            "key": "POR",
+            "t0": 39.554,
+            "t1": 39.716
+          },
+          {
+            "text": "qué?",
+            "key": "QUÉ",
+            "t0": 39.728,
+            "t1": 40.017
+          }
+        ]
+      ]
+    }
+  ],
+  "narration_end": 40.82,
+  "final_card_start": 41.17,
+  "final_card": {
+    "kicker": "RESUMEN: CIENCIA Y ESPIRITUALIDAD",
+    "title": "CADA UNA EN SU LUGAR",
+    "subtitle": "Frecuencia: magnitud física · Ley de atracción: creencia"
+  }
+}
