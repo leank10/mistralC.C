@@ -1,0 +1,16 @@
+{
+  "nombre": "Frecuencia Cuántica — paleta y estilo",
+  "referencia_de_estilo": "PIEZAVERSO (Asi se hace): gancho-pregunta, PASO 1/2/3, textos grandes ExtraBold, CTA de suscripcion",
+  "colores": {
+    "negro_espacial": "#04060E",
+    "azul_profundo": "#0A1633",
+    "cyan_luminoso": "#22D3EE",
+    "violeta": "#A78BFA",
+    "blanco_texto": "#EBF2FF"
+  },
+  "tipografias": {
+    "titulos_grandes": "Montserrat ExtraBold 64-110 px",
+    "subtitulos": "Montserrat Bold 52 px",
+    "badges_paso": "Montserrat Bold 36 px"
+  }
+}
