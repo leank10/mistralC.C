@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "Y si te dijera que una misma agua puede sentirse fría y caliente a la vez?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/CANAL_SHORTS/SEGUNDO_VIDEO/proyecto/../audio/narr_01_gancho.mp3",
+    "rate": "+4%"
+  },
+  {
+    "name": "02_frio",
+    "text": "Pon una mano en agua fría...",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/CANAL_SHORTS/SEGUNDO_VIDEO/proyecto/../audio/narr_02_frio.mp3",
+    "rate": "+10%"
+  },
+  {
+    "name": "03_tibia",
+    "text": "...y la otra en agua tibia. Espera unos segundos.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/CANAL_SHORTS/SEGUNDO_VIDEO/proyecto/../audio/narr_03_tibia.mp3",
+    "rate": "+10%"
+  },
+  {
+    "name": "04_mismo",
+    "text": "Ahora mete las dos manos en el mismo recipiente con agua tibia. Una sentirá que está más caliente... y la otra, que está más fría. Es la misma agua.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/CANAL_SHORTS/SEGUNDO_VIDEO/proyecto/../audio/narr_04_mismo.mp3",
+    "rate": "+10%"
+  },
+  {
+    "name": "05_explicacion",
+    "text": "Tus termorreceptores se adaptan a cada agua y luego comparan. Percibes diferencias... pero la temperatura es la misma.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/CANAL_SHORTS/SEGUNDO_VIDEO/proyecto/../audio/narr_05_explicacion.mp3",
+    "rate": "+10%"
+  },
+  {
+    "name": "06_cierre",
+    "text": "Qué otra ilusión quieres que pruebe? Suscríbete y acompáñame.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/CANAL_SHORTS/SEGUNDO_VIDEO/proyecto/../audio/narr_06_cierre.mp3",
+    "rate": "+4%"
+  }
+]
