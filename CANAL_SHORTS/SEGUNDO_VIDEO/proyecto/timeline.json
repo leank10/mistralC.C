@@ -1,0 +1,767 @@
+{
+  "fps": 30,
+  "total_duration": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_gancho",
+      "text": "Y si te dijera que una misma agua puede sentirse fría y caliente a la vez?",
+      "start": 0.3,
+      "end": 4.79,
+      "duration": 4.49,
+      "rate": "+4%"
+    },
+    {
+      "name": "02_frio",
+      "text": "Pon una mano en agua fría...",
+      "start": 5.19,
+      "end": 7.47,
+      "duration": 2.28,
+      "rate": "+10%"
+    },
+    {
+      "name": "03_tibia",
+      "text": "...y la otra en agua tibia. Espera unos segundos.",
+      "start": 7.87,
+      "end": 12.17,
+      "duration": 4.3,
+      "rate": "+10%"
+    },
+    {
+      "name": "04_mismo",
+      "text": "Ahora mete las dos manos en el mismo recipiente con agua tibia. Una sentirá que está más caliente... y la otra, que está más fría. Es la misma agua.",
+      "start": 12.57,
+      "end": 22.36,
+      "duration": 9.79,
+      "rate": "+10%"
+    },
+    {
+      "name": "05_explicacion",
+      "text": "Tus termorreceptores se adaptan a cada agua y luego comparan. Percibes diferencias... pero la temperatura es la misma.",
+      "start": 22.76,
+      "end": 30.18,
+      "duration": 7.42,
+      "rate": "+10%"
+    },
+    {
+      "name": "06_cierre",
+      "text": "Qué otra ilusión quieres que pruebe? Suscríbete y acompáñame.",
+      "start": 30.58,
+      "end": 35.6,
+      "duration": 5.02,
+      "rate": "+4%"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "gancho",
+      "start": 0.0,
+      "end": 5.19
+    },
+    {
+      "id": 2,
+      "name": "frio",
+      "start": 5.19,
+      "end": 7.87
+    },
+    {
+      "id": 3,
+      "name": "tibia",
+      "start": 7.87,
+      "end": 12.57
+    },
+    {
+      "id": 4,
+      "name": "mismo",
+      "start": 12.57,
+      "end": 22.76
+    },
+    {
+      "id": 5,
+      "name": "explicacion",
+      "start": 22.76,
+      "end": 30.58
+    },
+    {
+      "id": 6,
+      "name": "cierre",
+      "start": 30.58,
+      "end": 35.95
+    },
+    {
+      "id": 7,
+      "name": "tarjeta_final",
+      "start": 35.95,
+      "end": 45.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.34,
+      "end": 2.968,
+      "lines": [
+        [
+          {
+            "text": "¿Y",
+            "key": "Y",
+            "t0": 0.4,
+            "t1": 0.568
+          },
+          {
+            "text": "si",
+            "key": "SI",
+            "t0": 0.58,
+            "t1": 0.7
+          },
+          {
+            "text": "te",
+            "key": "TE",
+            "t0": 0.712,
+            "t1": 0.797
+          },
+          {
+            "text": "dijera",
+            "key": "DIJERA",
+            "t0": 0.809,
+            "t1": 1.181
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 1.193,
+            "t1": 1.301
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 1.313,
+            "t1": 1.47
+          },
+          {
+            "text": "misma",
+            "key": "MISMA",
+            "t0": 1.482,
+            "t1": 1.77
+          }
+        ],
+        [
+          {
+            "text": "agua",
+            "key": "AGUA",
+            "t0": 1.782,
+            "t1": 2.023
+          },
+          {
+            "text": "puede",
+            "key": "PUEDE",
+            "t0": 2.035,
+            "t1": 2.263
+          },
+          {
+            "text": "sentirse",
+            "key": "SENTIRSE",
+            "t0": 2.275,
+            "t1": 2.756
+          },
+          {
+            "text": "fría",
+            "key": "FRÍA",
+            "t0": 2.768,
+            "t1": 3.008
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 3.02,
+            "t1": 3.056
+          }
+        ]
+      ]
+    },
+    {
+      "start": 3.008,
+      "end": 4.226,
+      "lines": [
+        [
+          {
+            "text": "caliente",
+            "key": "CALIENTE",
+            "t0": 3.068,
+            "t1": 3.453
+          },
+          {
+            "text": "a",
+            "key": "A",
+            "t0": 3.465,
+            "t1": 3.489
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 3.501,
+            "t1": 3.585
+          },
+          {
+            "text": "vez?",
+            "key": "VEZ",
+            "t0": 3.597,
+            "t1": 3.946
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.228,
+      "end": 6.965,
+      "lines": [
+        [
+          {
+            "text": "Pon",
+            "key": "PON",
+            "t0": 5.288,
+            "t1": 5.492
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 5.504,
+            "t1": 5.64
+          },
+          {
+            "text": "mano",
+            "key": "MANO",
+            "t0": 5.651,
+            "t1": 5.924
+          },
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 5.935,
+            "t1": 6.026
+          },
+          {
+            "text": "agua",
+            "key": "AGUA",
+            "t0": 6.038,
+            "t1": 6.22
+          },
+          {
+            "text": "fría...",
+            "key": "FRÍA",
+            "t0": 6.231,
+            "t1": 6.685
+          }
+        ]
+      ]
+    },
+    {
+      "start": 7.908,
+      "end": 9.611,
+      "lines": [
+        [
+          {
+            "text": "...y",
+            "key": "Y",
+            "t0": 7.968,
+            "t1": 8.115
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 8.127,
+            "t1": 8.263
+          },
+          {
+            "text": "otra",
+            "key": "OTRA",
+            "t0": 8.275,
+            "t1": 8.49
+          },
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 8.502,
+            "t1": 8.604
+          },
+          {
+            "text": "agua",
+            "key": "AGUA",
+            "t0": 8.615,
+            "t1": 8.809
+          },
+          {
+            "text": "tibia.",
+            "key": "TIBIA",
+            "t0": 8.82,
+            "t1": 9.331
+          }
+        ]
+      ]
+    },
+    {
+      "start": 10.051,
+      "end": 11.641,
+      "lines": [
+        [
+          {
+            "text": "Espera",
+            "key": "ESPERA",
+            "t0": 10.111,
+            "t1": 10.543
+          },
+          {
+            "text": "unos",
+            "key": "UNOS",
+            "t0": 10.554,
+            "t1": 10.747
+          },
+          {
+            "text": "segundos.",
+            "key": "SEGUNDOS",
+            "t0": 10.759,
+            "t1": 11.361
+          }
+        ]
+      ]
+    },
+    {
+      "start": 12.61,
+      "end": 13.979000000000001,
+      "lines": [
+        [
+          {
+            "text": "Ahora",
+            "key": "AHORA",
+            "t0": 12.67,
+            "t1": 12.977
+          },
+          {
+            "text": "mete",
+            "key": "METE",
+            "t0": 12.988,
+            "t1": 13.238
+          },
+          {
+            "text": "las",
+            "key": "LAS",
+            "t0": 13.25,
+            "t1": 13.409
+          }
+        ],
+        [
+          {
+            "text": "dos",
+            "key": "DOS",
+            "t0": 13.42,
+            "t1": 13.568
+          },
+          {
+            "text": "manos",
+            "key": "MANOS",
+            "t0": 13.579,
+            "t1": 13.886
+          },
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 13.897,
+            "t1": 13.977
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 13.988,
+            "t1": 14.068
+          }
+        ]
+      ]
+    },
+    {
+      "start": 14.019,
+      "end": 15.927,
+      "lines": [
+        [
+          {
+            "text": "mismo",
+            "key": "MISMO",
+            "t0": 14.079,
+            "t1": 14.329
+          },
+          {
+            "text": "recipiente",
+            "key": "RECIPIENTE",
+            "t0": 14.34,
+            "t1": 14.829
+          }
+        ],
+        [
+          {
+            "text": "con",
+            "key": "CON",
+            "t0": 14.84,
+            "t1": 14.988
+          },
+          {
+            "text": "agua",
+            "key": "AGUA",
+            "t0": 15.0,
+            "t1": 15.17
+          },
+          {
+            "text": "tibia.",
+            "key": "TIBIA",
+            "t0": 15.181,
+            "t1": 15.647
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.367,
+      "end": 18.134,
+      "lines": [
+        [
+          {
+            "text": "Una",
+            "key": "UNA",
+            "t0": 16.427,
+            "t1": 16.677
+          },
+          {
+            "text": "sentirá",
+            "key": "SENTIRÁ",
+            "t0": 16.688,
+            "t1": 17.075
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 17.086,
+            "t1": 17.188
+          }
+        ],
+        [
+          {
+            "text": "está",
+            "key": "ESTÁ",
+            "t0": 17.2,
+            "t1": 17.381
+          },
+          {
+            "text": "más",
+            "key": "MÁS",
+            "t0": 17.393,
+            "t1": 17.563
+          },
+          {
+            "text": "caliente...",
+            "key": "CALIENTE",
+            "t0": 17.575,
+            "t1": 18.029
+          }
+        ]
+      ]
+    },
+    {
+      "start": 18.174,
+      "end": 20.036,
+      "lines": [
+        [
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 18.234,
+            "t1": 18.256
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 18.268,
+            "t1": 18.381
+          },
+          {
+            "text": "otra,",
+            "key": "OTRA",
+            "t0": 18.393,
+            "t1": 18.654
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 18.836,
+            "t1": 18.927
+          },
+          {
+            "text": "está",
+            "key": "ESTÁ",
+            "t0": 18.938,
+            "t1": 19.131
+          },
+          {
+            "text": "más",
+            "key": "MÁS",
+            "t0": 19.143,
+            "t1": 19.325
+          },
+          {
+            "text": "fría.",
+            "key": "FRÍA",
+            "t0": 19.336,
+            "t1": 19.756
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.478,
+      "end": 21.852,
+      "lines": [
+        [
+          {
+            "text": "Es",
+            "key": "ES",
+            "t0": 20.538,
+            "t1": 20.743
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 20.754,
+            "t1": 20.845
+          },
+          {
+            "text": "misma",
+            "key": "MISMA",
+            "t0": 20.856,
+            "t1": 21.129
+          },
+          {
+            "text": "agua.",
+            "key": "AGUA",
+            "t0": 21.14,
+            "t1": 21.572
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.8,
+      "end": 25.044,
+      "lines": [
+        [
+          {
+            "text": "Tus",
+            "key": "TUS",
+            "t0": 22.86,
+            "t1": 23.087
+          },
+          {
+            "text": "termorreceptores",
+            "key": "TERMORRECEPTORES",
+            "t0": 23.099,
+            "t1": 23.837
+          },
+          {
+            "text": "se",
+            "key": "SE",
+            "t0": 23.849,
+            "t1": 23.928
+          }
+        ],
+        [
+          {
+            "text": "adaptan",
+            "key": "ADAPTAN",
+            "t0": 23.94,
+            "t1": 24.28
+          },
+          {
+            "text": "a",
+            "key": "A",
+            "t0": 24.292,
+            "t1": 24.337
+          },
+          {
+            "text": "cada",
+            "key": "CADA",
+            "t0": 24.349,
+            "t1": 24.576
+          },
+          {
+            "text": "agua",
+            "key": "AGUA",
+            "t0": 24.587,
+            "t1": 24.837
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 24.849,
+            "t1": 24.883
+          },
+          {
+            "text": "luego",
+            "key": "LUEGO",
+            "t0": 24.894,
+            "t1": 25.133
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.084,
+      "end": 27.801000000000002,
+      "lines": [
+        [
+          {
+            "text": "comparan.",
+            "key": "COMPARAN",
+            "t0": 25.144,
+            "t1": 25.78
+          },
+          {
+            "text": "Percibes",
+            "key": "PERCIBES",
+            "t0": 26.56,
+            "t1": 27.037
+          }
+        ],
+        [
+          {
+            "text": "diferencias...",
+            "key": "DIFERENCIAS",
+            "t0": 27.049,
+            "t1": 27.696
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.841,
+      "end": 29.658,
+      "lines": [
+        [
+          {
+            "text": "pero",
+            "key": "PERO",
+            "t0": 27.901,
+            "t1": 28.071
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 28.083,
+            "t1": 28.162
+          },
+          {
+            "text": "temperatura",
+            "key": "TEMPERATURA",
+            "t0": 28.174,
+            "t1": 28.73
+          }
+        ],
+        [
+          {
+            "text": "es",
+            "key": "ES",
+            "t0": 28.742,
+            "t1": 28.833
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 28.844,
+            "t1": 28.912
+          },
+          {
+            "text": "misma.",
+            "key": "MISMA",
+            "t0": 28.924,
+            "t1": 29.378
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.62,
+      "end": 32.679,
+      "lines": [
+        [
+          {
+            "text": "¿Qué",
+            "key": "QUÉ",
+            "t0": 30.68,
+            "t1": 30.896
+          },
+          {
+            "text": "otra",
+            "key": "OTRA",
+            "t0": 30.908,
+            "t1": 31.101
+          },
+          {
+            "text": "ilusión",
+            "key": "ILUSIÓN",
+            "t0": 31.113,
+            "t1": 31.521
+          }
+        ],
+        [
+          {
+            "text": "quieres",
+            "key": "QUIERES",
+            "t0": 31.533,
+            "t1": 31.834
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 31.846,
+            "t1": 31.942
+          },
+          {
+            "text": "pruebe?",
+            "key": "PRUEBE",
+            "t0": 31.954,
+            "t1": 32.399
+          }
+        ]
+      ]
+    },
+    {
+      "start": 33.165,
+      "end": 35.044,
+      "lines": [
+        [
+          {
+            "text": "Suscríbete",
+            "key": "SUSCRÍBETE",
+            "t0": 33.225,
+            "t1": 33.946
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 33.958,
+            "t1": 34.018
+          },
+          {
+            "text": "acompáñame.",
+            "key": "ACOMPÁÑAME",
+            "t0": 34.03,
+            "t1": 34.764
+          }
+        ]
+      ]
+    }
+  ],
+  "narration_end": 35.6,
+  "final_card_start": 35.95,
+  "final_card": {
+    "kicker": "EXPERIMENTO DE PERCEPCIÓN",
+    "title": "SUSCRÍBETE",
+    "subtitle": "Acompáñame en este canal"
+  }
+}
