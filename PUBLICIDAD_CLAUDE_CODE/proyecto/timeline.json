@@ -1,0 +1,505 @@
+{
+  "fps": 30,
+  "total_duration": 30.0,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_gancho",
+      "text": "Te quedaste sin tokens... ¿y si te dijera que podés usar Claude Code gratis?",
+      "start": 0.2,
+      "end": 4.95,
+      "duration": 4.75,
+      "rate": "+10%"
+    },
+    {
+      "name": "02_solucion",
+      "text": "Conocé una nueva forma de acceder a Claude Code.",
+      "start": 5.4,
+      "end": 8.66,
+      "duration": 3.26,
+      "rate": "+10%"
+    },
+    {
+      "name": "03_caracteristicas",
+      "text": "Servidores conectados, tokens fluyendo, aplicaciones que se construyen solas. Programá, creá y automatizá.",
+      "start": 11.4,
+      "end": 19.1,
+      "duration": 7.7,
+      "rate": "+12%"
+    },
+    {
+      "name": "04_transformacion",
+      "text": "Dejá de limitar tus ideas. Aprovechá el poder de la inteligencia artificial.",
+      "start": 20.2,
+      "end": 25.36,
+      "duration": 5.16,
+      "rate": "+18%"
+    },
+    {
+      "name": "05_cta",
+      "text": "¿Querés saber cómo conseguirlo? Escribime por WhatsApp.",
+      "start": 25.6,
+      "end": 29.7,
+      "duration": 4.1,
+      "rate": "+15%"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "gancho",
+      "start": 0.0,
+      "end": 5.0
+    },
+    {
+      "id": 2,
+      "name": "solucion",
+      "start": 5.0,
+      "end": 11.0
+    },
+    {
+      "id": 3,
+      "name": "caracteristicas",
+      "start": 11.0,
+      "end": 20.0
+    },
+    {
+      "id": 4,
+      "name": "transformacion",
+      "start": 20.0,
+      "end": 25.0
+    },
+    {
+      "id": 5,
+      "name": "cta",
+      "start": 25.0,
+      "end": 30.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.235,
+      "end": 1.661,
+      "lines": [
+        [
+          {
+            "text": "Te",
+            "key": "TE",
+            "t0": 0.295,
+            "t1": 0.409
+          },
+          {
+            "text": "quedaste",
+            "key": "QUEDASTE",
+            "t0": 0.466,
+            "t1": 0.852
+          },
+          {
+            "text": "sin",
+            "key": "SIN",
+            "t0": 0.864,
+            "t1": 1.08
+          },
+          {
+            "text": "tokens...",
+            "key": "TOKENS",
+            "t0": 1.091,
+            "t1": 1.602
+          }
+        ]
+      ]
+    },
+    {
+      "start": 1.701,
+      "end": 4.352,
+      "lines": [
+        [
+          {
+            "text": "¿y",
+            "key": "Y",
+            "t0": 1.761,
+            "t1": 1.83
+          },
+          {
+            "text": "si",
+            "key": "SI",
+            "t0": 1.841,
+            "t1": 1.955
+          },
+          {
+            "text": "te",
+            "key": "TE",
+            "t0": 2.011,
+            "t1": 2.068
+          },
+          {
+            "text": "dijera",
+            "key": "DIJERA",
+            "t0": 2.091,
+            "t1": 2.409
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 2.466,
+            "t1": 2.534
+          },
+          {
+            "text": "podés",
+            "key": "PODÉS",
+            "t0": 2.602,
+            "t1": 2.852
+          }
+        ],
+        [
+          {
+            "text": "usar",
+            "key": "USAR",
+            "t0": 2.875,
+            "t1": 3.068
+          },
+          {
+            "text": "Claude",
+            "key": "CLAUDE",
+            "t0": 3.125,
+            "t1": 3.386
+          },
+          {
+            "text": "Code",
+            "key": "CODE",
+            "t0": 3.443,
+            "t1": 3.625
+          },
+          {
+            "text": "gratis?",
+            "key": "GRATIS",
+            "t0": 3.636,
+            "t1": 4.102
+          }
+        ]
+      ]
+    },
+    {
+      "start": 5.435,
+      "end": 8.086,
+      "lines": [
+        [
+          {
+            "text": "Conocé",
+            "key": "CONOCÉ",
+            "t0": 5.495,
+            "t1": 5.87
+          },
+          {
+            "text": "una",
+            "key": "UNA",
+            "t0": 5.905,
+            "t1": 6.052
+          },
+          {
+            "text": "nueva",
+            "key": "NUEVA",
+            "t0": 6.086,
+            "t1": 6.314
+          },
+          {
+            "text": "forma",
+            "key": "FORMA",
+            "t0": 6.336,
+            "t1": 6.609
+          }
+        ],
+        [
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 6.643,
+            "t1": 6.7
+          },
+          {
+            "text": "acceder",
+            "key": "ACCEDER",
+            "t0": 6.7,
+            "t1": 7.075
+          },
+          {
+            "text": "a",
+            "key": "A",
+            "t0": 7.086,
+            "t1": 7.143
+          },
+          {
+            "text": "Claude",
+            "key": "CLAUDE",
+            "t0": 7.2,
+            "t1": 7.461
+          },
+          {
+            "text": "Code.",
+            "key": "CODE",
+            "t0": 7.518,
+            "t1": 7.836
+          }
+        ]
+      ]
+    },
+    {
+      "start": 11.436,
+      "end": 13.952000000000002,
+      "lines": [
+        [
+          {
+            "text": "Servidores",
+            "key": "SERVIDORES",
+            "t0": 11.496,
+            "t1": 12.076
+          },
+          {
+            "text": "conectados,",
+            "key": "CONECTADOS",
+            "t0": 12.11,
+            "t1": 12.724
+          }
+        ],
+        [
+          {
+            "text": "tokens",
+            "key": "TOKENS",
+            "t0": 12.913,
+            "t1": 13.271
+          },
+          {
+            "text": "fluyendo,",
+            "key": "FLUYENDO",
+            "t0": 13.282,
+            "t1": 13.773
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.992,
+      "end": 16.021,
+      "lines": [
+        [
+          {
+            "text": "aplicaciones",
+            "key": "APLICACIONES",
+            "t0": 14.052,
+            "t1": 14.61
+          },
+          {
+            "text": "que",
+            "key": "QUE",
+            "t0": 14.643,
+            "t1": 14.699
+          },
+          {
+            "text": "se",
+            "key": "SE",
+            "t0": 14.721,
+            "t1": 14.811
+          }
+        ],
+        [
+          {
+            "text": "construyen",
+            "key": "CONSTRUYEN",
+            "t0": 14.855,
+            "t1": 15.346
+          },
+          {
+            "text": "solas.",
+            "key": "SOLAS",
+            "t0": 15.358,
+            "t1": 15.771
+          }
+        ]
+      ]
+    },
+    {
+      "start": 16.53,
+      "end": 18.514,
+      "lines": [
+        [
+          {
+            "text": "Programá,",
+            "key": "PROGRAMÁ",
+            "t0": 16.59,
+            "t1": 17.025
+          },
+          {
+            "text": "creá",
+            "key": "CREÁ",
+            "t0": 17.315,
+            "t1": 17.561
+          },
+          {
+            "text": "y",
+            "key": "Y",
+            "t0": 17.605,
+            "t1": 17.661
+          },
+          {
+            "text": "automatizá.",
+            "key": "AUTOMATIZÁ",
+            "t0": 17.672,
+            "t1": 18.264
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.234,
+      "end": 21.921,
+      "lines": [
+        [
+          {
+            "text": "Dejá",
+            "key": "DEJÁ",
+            "t0": 20.294,
+            "t1": 20.559
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 20.591,
+            "t1": 20.654
+          },
+          {
+            "text": "limitar",
+            "key": "LIMITAR",
+            "t0": 20.676,
+            "t1": 20.993
+          },
+          {
+            "text": "tus",
+            "key": "TUS",
+            "t0": 21.057,
+            "t1": 21.195
+          },
+          {
+            "text": "ideas.",
+            "key": "IDEAS",
+            "t0": 21.216,
+            "t1": 21.671
+          }
+        ]
+      ]
+    },
+    {
+      "start": 22.386,
+      "end": 24.825,
+      "lines": [
+        [
+          {
+            "text": "Aprovechá",
+            "key": "APROVECHÁ",
+            "t0": 22.446,
+            "t1": 22.922
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 22.944,
+            "t1": 23.007
+          },
+          {
+            "text": "poder",
+            "key": "PODER",
+            "t0": 23.071,
+            "t1": 23.283
+          },
+          {
+            "text": "de",
+            "key": "DE",
+            "t0": 23.314,
+            "t1": 23.378
+          }
+        ],
+        [
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 23.399,
+            "t1": 23.452
+          },
+          {
+            "text": "inteligencia",
+            "key": "INTELIGENCIA",
+            "t0": 23.463,
+            "t1": 23.982
+          },
+          {
+            "text": "artificial.",
+            "key": "ARTIFICIAL",
+            "t0": 23.982,
+            "t1": 24.575
+          }
+        ]
+      ]
+    },
+    {
+      "start": 25.633,
+      "end": 27.27,
+      "lines": [
+        [
+          {
+            "text": "¿Querés",
+            "key": "QUERÉS",
+            "t0": 25.693,
+            "t1": 25.943
+          },
+          {
+            "text": "saber",
+            "key": "SABER",
+            "t0": 25.943,
+            "t1": 26.204
+          }
+        ],
+        [
+          {
+            "text": "cómo",
+            "key": "CÓMO",
+            "t0": 26.259,
+            "t1": 26.411
+          },
+          {
+            "text": "conseguirlo?",
+            "key": "CONSEGUIRLO",
+            "t0": 26.454,
+            "t1": 27.02
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.761,
+      "end": 29.179,
+      "lines": [
+        [
+          {
+            "text": "Escribime",
+            "key": "ESCRIBIME",
+            "t0": 27.821,
+            "t1": 28.31
+          },
+          {
+            "text": "por",
+            "key": "POR",
+            "t0": 28.375,
+            "t1": 28.473
+          },
+          {
+            "text": "WhatsApp.",
+            "key": "WHATSAPP",
+            "t0": 28.495,
+            "t1": 28.929
+          }
+        ]
+      ]
+    }
+  ],
+  "legal_note": "Publicidad no oficial · Oferta y condiciones a confirmar · Claude Code es marca de Anthropic"
+}

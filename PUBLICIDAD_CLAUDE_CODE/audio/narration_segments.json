@@ -1,0 +1,32 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "Te quedaste sin tokens... ¿y si te dijera que podés usar Claude Code gratis?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PUBLICIDAD_CLAUDE_CODE/proyecto/../audio/narr_01_gancho.mp3",
+    "rate": "+10%"
+  },
+  {
+    "name": "02_solucion",
+    "text": "Conocé una nueva forma de acceder a Claude Code.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PUBLICIDAD_CLAUDE_CODE/proyecto/../audio/narr_02_solucion.mp3",
+    "rate": "+10%"
+  },
+  {
+    "name": "03_caracteristicas",
+    "text": "Servidores conectados, tokens fluyendo, aplicaciones que se construyen solas. Programá, creá y automatizá.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PUBLICIDAD_CLAUDE_CODE/proyecto/../audio/narr_03_caracteristicas.mp3",
+    "rate": "+12%"
+  },
+  {
+    "name": "04_transformacion",
+    "text": "Dejá de limitar tus ideas. Aprovechá el poder de la inteligencia artificial.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PUBLICIDAD_CLAUDE_CODE/proyecto/../audio/narr_04_transformacion.mp3",
+    "rate": "+18%"
+  },
+  {
+    "name": "05_cta",
+    "text": "¿Querés saber cómo conseguirlo? Escribime por WhatsApp.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/PUBLICIDAD_CLAUDE_CODE/proyecto/../audio/narr_05_cta.mp3",
+    "rate": "+15%"
+  }
+]
