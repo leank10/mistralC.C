@@ -1,0 +1,55 @@
+1
+00:00:00,335 --> 00:00:02,308
+¿Te quedaste sin
+tokens otra vez?
+
+2
+00:00:02,829 --> 00:00:04,724
+¿Existe Claude Code ilimitado?
+
+3
+00:00:06,335 --> 00:00:08,620
+No existe ilimitado
+gratis garantizado.
+
+4
+00:00:09,142 --> 00:00:11,840
+Cuidado con las estafas y
+las cuentas compartidas.
+
+5
+00:00:13,335 --> 00:00:14,545
+Tus opciones legales:
+
+6
+00:00:14,585 --> 00:00:17,022
+suscripción oficial de
+Anthropic, API con créditos de
+
+7
+00:00:17,062 --> 00:00:19,616
+pago por uso, o planes
+Team y Enterprise.
+
+8
+00:00:25,334 --> 00:00:26,621
+Y optimizá tu consumo:
+
+9
+00:00:26,661 --> 00:00:28,265
+usá el modelo
+correcto y recortá
+
+10
+00:00:28,305 --> 00:00:30,205
+el contexto para
+ahorrar tokens.
+
+11
+00:00:31,335 --> 00:00:32,504
+¿Querés empezar hoy?
+
+12
+00:00:33,006 --> 00:00:34,454
+Escribime por WhatsApp.
+

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "¿Te quedaste sin tokens otra vez? ¿Existe Claude Code ilimitado?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/SHORT_CLAUDE_ILIMITADO/proyecto/../audio/narr_01_gancho.mp3",
+    "rate": "+12%"
+  },
+  {
+    "name": "02_realidad",
+    "text": "No existe ilimitado gratis garantizado. Cuidado con las estafas y las cuentas compartidas.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/SHORT_CLAUDE_ILIMITADO/proyecto/../audio/narr_02_realidad.mp3",
+    "rate": "+12%"
+  },
+  {
+    "name": "03_opciones",
+    "text": "Tus opciones legales: suscripción oficial de Anthropic, API con créditos de pago por uso, o planes Team y Enterprise.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/SHORT_CLAUDE_ILIMITADO/proyecto/../audio/narr_03_opciones.mp3",
+    "rate": "+12%"
+  },
+  {
+    "name": "04_optimizar",
+    "text": "Y optimizá tu consumo: usá el modelo correcto y recortá el contexto para ahorrar tokens.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/SHORT_CLAUDE_ILIMITADO/proyecto/../audio/narr_04_optimizar.mp3",
+    "rate": "+14%"
+  },
+  {
+    "name": "05_cta",
+    "text": "¿Querés empezar hoy? Escribime por WhatsApp.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/SHORT_CLAUDE_ILIMITADO/proyecto/../audio/narr_05_cta.mp3",
+    "rate": "+12%"
+  }
+]
