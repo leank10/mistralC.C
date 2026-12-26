@@ -1,0 +1,13 @@
+{
+  "nombre": "Short infantil — paleta alegre",
+  "colores": {
+    "amarillo": "#FFD23F",
+    "naranja": "#FF8C00",
+    "cian": "#00C2FF",
+    "rosa": "#FF5CA8",
+    "verde": "#50C878",
+    "oscuro_texto": "#140E28"
+  },
+  "estilo": "personajes del usuario con zooms, confeti, subtitulos karaoke amarillos",
+  "audiencia": "4 a 11 años"
+}

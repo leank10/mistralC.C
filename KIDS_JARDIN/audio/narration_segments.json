@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01_gancho",
+    "text": "¡El loro se robó las llaves del jardín! ¿Podrán recuperarlas?",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/KIDS_JARDIN/proyecto/../audio/narr_01_gancho.mp3",
+    "rate": "+8%"
+  },
+  {
+    "name": "02_toby",
+    "text": "Toby el perrito sale corriendo a buscarlas, con todo su energía.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/KIDS_JARDIN/proyecto/../audio/narr_02_toby.mp3",
+    "rate": "+8%"
+  },
+  {
+    "name": "03_michi",
+    "text": "Michi el gatito va rapidísimo entre las flores.",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/KIDS_JARDIN/proyecto/../audio/narr_03_michi.mp3",
+    "rate": "+8%"
+  },
+  {
+    "name": "04_nube",
+    "text": "Y Nube la cabra las busca... ¡comiendo las flores!",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/KIDS_JARDIN/proyecto/../audio/narr_04_nube.mp3",
+    "rate": "+8%"
+  },
+  {
+    "name": "05_revelacion",
+    "text": "¡Ah! Las escondí porque quería jugar. ¡Hasta luego, amigos!",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/KIDS_JARDIN/proyecto/../audio/narr_05_revelacion.mp3",
+    "rate": "+8%"
+  },
+  {
+    "name": "06_cta",
+    "text": "¡Las encontraron en su nido! ¿Qué aventura quieren ver ahora? ¡Suscríbete!",
+    "mp3": "/workspace/NEXORA_VIDEO_STUDIO/KIDS_JARDIN/proyecto/../audio/narr_06_cta.mp3",
+    "rate": "+8%"
+  }
+]

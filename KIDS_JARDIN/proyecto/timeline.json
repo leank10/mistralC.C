@@ -1,0 +1,529 @@
+{
+  "fps": 30,
+  "total_duration": 45.0,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "name": "01_gancho",
+      "text": "¡El loro se robó las llaves del jardín! ¿Podrán recuperarlas?",
+      "start": 0.3,
+      "end": 5.15,
+      "duration": 4.85,
+      "rate": "+8%"
+    },
+    {
+      "name": "02_toby",
+      "text": "Toby el perrito sale corriendo a buscarlas, con todo su energía.",
+      "start": 6.3,
+      "end": 10.45,
+      "duration": 4.15,
+      "rate": "+8%"
+    },
+    {
+      "name": "03_michi",
+      "text": "Michi el gatito va rapidísimo entre las flores.",
+      "start": 13.3,
+      "end": 16.64,
+      "duration": 3.34,
+      "rate": "+8%"
+    },
+    {
+      "name": "04_nube",
+      "text": "Y Nube la cabra las busca... ¡comiendo las flores!",
+      "start": 20.3,
+      "end": 23.64,
+      "duration": 3.34,
+      "rate": "+8%"
+    },
+    {
+      "name": "05_revelacion",
+      "text": "¡Ah! Las escondí porque quería jugar. ¡Hasta luego, amigos!",
+      "start": 27.3,
+      "end": 33.06,
+      "duration": 5.76,
+      "rate": "+8%"
+    },
+    {
+      "name": "06_cta",
+      "text": "¡Las encontraron en su nido! ¿Qué aventura quieren ver ahora? ¡Suscríbete!",
+      "start": 35.3,
+      "end": 41.23,
+      "duration": 5.93,
+      "rate": "+8%"
+    }
+  ],
+  "scenes": [
+    {
+      "id": 1,
+      "name": "gancho",
+      "start": 0.0,
+      "end": 6.0
+    },
+    {
+      "id": 2,
+      "name": "toby",
+      "start": 6.0,
+      "end": 13.0
+    },
+    {
+      "id": 3,
+      "name": "michi",
+      "start": 13.0,
+      "end": 20.0
+    },
+    {
+      "id": 4,
+      "name": "nube",
+      "start": 20.0,
+      "end": 27.0
+    },
+    {
+      "id": 5,
+      "name": "revelacion",
+      "start": 27.0,
+      "end": 35.0
+    },
+    {
+      "id": 6,
+      "name": "cta",
+      "start": 35.0,
+      "end": 45.0
+    }
+  ],
+  "captions": [
+    {
+      "start": 0.336,
+      "end": 4.531,
+      "lines": [
+        [
+          {
+            "text": "¿¡El",
+            "key": "EL",
+            "t0": 0.396,
+            "t1": 0.558
+          },
+          {
+            "text": "loro",
+            "key": "LORO",
+            "t0": 0.558,
+            "t1": 0.836
+          },
+          {
+            "text": "se",
+            "key": "SE",
+            "t0": 0.848,
+            "t1": 0.987
+          },
+          {
+            "text": "robó",
+            "key": "ROBÓ",
+            "t0": 1.021,
+            "t1": 1.264
+          },
+          {
+            "text": "las",
+            "key": "LAS",
+            "t0": 1.299,
+            "t1": 1.38
+          },
+          {
+            "text": "llaves",
+            "key": "LLAVES",
+            "t0": 1.403,
+            "t1": 1.693
+          },
+          {
+            "text": "del",
+            "key": "DEL",
+            "t0": 1.716,
+            "t1": 1.832
+          }
+        ],
+        [
+          {
+            "text": "jardín!",
+            "key": "JARDÍN",
+            "t0": 1.843,
+            "t1": 2.248
+          },
+          {
+            "text": "¿Podrán",
+            "key": "PODRÁN",
+            "t0": 3.101,
+            "t1": 3.448
+          },
+          {
+            "text": "recuperarlas?",
+            "key": "RECUPERARLAS",
+            "t0": 3.471,
+            "t1": 4.281
+          }
+        ]
+      ]
+    },
+    {
+      "start": 6.336,
+      "end": 9.829,
+      "lines": [
+        [
+          {
+            "text": "Toby",
+            "key": "TOBY",
+            "t0": 6.396,
+            "t1": 6.628
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 6.628,
+            "t1": 6.709
+          },
+          {
+            "text": "perrito",
+            "key": "PERRITO",
+            "t0": 6.778,
+            "t1": 7.114
+          },
+          {
+            "text": "sale",
+            "key": "SALE",
+            "t0": 7.125,
+            "t1": 7.334
+          },
+          {
+            "text": "corriendo",
+            "key": "CORRIENDO",
+            "t0": 7.392,
+            "t1": 7.75
+          },
+          {
+            "text": "a",
+            "key": "A",
+            "t0": 7.75,
+            "t1": 7.762
+          }
+        ],
+        [
+          {
+            "text": "buscarlas,",
+            "key": "BUSCARLAS",
+            "t0": 7.797,
+            "t1": 8.422
+          },
+          {
+            "text": "con",
+            "key": "CON",
+            "t0": 8.63,
+            "t1": 8.815
+          },
+          {
+            "text": "todo",
+            "key": "TODO",
+            "t0": 8.838,
+            "t1": 9.012
+          },
+          {
+            "text": "su",
+            "key": "SU",
+            "t0": 9.024,
+            "t1": 9.128
+          },
+          {
+            "text": "energía.",
+            "key": "ENERGÍA",
+            "t0": 9.128,
+            "t1": 9.579
+          }
+        ]
+      ]
+    },
+    {
+      "start": 13.336,
+      "end": 16.019,
+      "lines": [
+        [
+          {
+            "text": "Michi",
+            "key": "MICHI",
+            "t0": 13.396,
+            "t1": 13.743
+          },
+          {
+            "text": "el",
+            "key": "EL",
+            "t0": 13.744,
+            "t1": 13.859
+          },
+          {
+            "text": "gatito",
+            "key": "GATITO",
+            "t0": 13.871,
+            "t1": 14.23
+          },
+          {
+            "text": "va",
+            "key": "VA",
+            "t0": 14.253,
+            "t1": 14.369
+          }
+        ],
+        [
+          {
+            "text": "rapidísimo",
+            "key": "RAPIDÍSIMO",
+            "t0": 14.392,
+            "t1": 14.982
+          },
+          {
+            "text": "entre",
+            "key": "ENTRE",
+            "t0": 14.994,
+            "t1": 15.167
+          },
+          {
+            "text": "las",
+            "key": "LAS",
+            "t0": 15.19,
+            "t1": 15.294
+          },
+          {
+            "text": "flores.",
+            "key": "FLORES",
+            "t0": 15.306,
+            "t1": 15.769
+          }
+        ]
+      ]
+    },
+    {
+      "start": 20.336,
+      "end": 21.708000000000002,
+      "lines": [
+        [
+          {
+            "text": "Y",
+            "key": "Y",
+            "t0": 20.396,
+            "t1": 20.512
+          },
+          {
+            "text": "Nube",
+            "key": "NUBE",
+            "t0": 20.547,
+            "t1": 20.744
+          },
+          {
+            "text": "la",
+            "key": "LA",
+            "t0": 20.778,
+            "t1": 20.859
+          },
+          {
+            "text": "cabra",
+            "key": "CABRA",
+            "t0": 20.917,
+            "t1": 21.137
+          },
+          {
+            "text": "las",
+            "key": "LAS",
+            "t0": 21.16,
+            "t1": 21.276
+          },
+          {
+            "text": "busca...",
+            "key": "BUSCA",
+            "t0": 21.288,
+            "t1": 21.658
+          }
+        ]
+      ]
+    },
+    {
+      "start": 21.748,
+      "end": 23.031,
+      "lines": [
+        [
+          {
+            "text": "¡comiendo",
+            "key": "COMIENDO",
+            "t0": 21.808,
+            "t1": 22.156
+          },
+          {
+            "text": "las",
+            "key": "LAS",
+            "t0": 22.19,
+            "t1": 22.294
+          },
+          {
+            "text": "flores!",
+            "key": "FLORES",
+            "t0": 22.306,
+            "t1": 22.781
+          }
+        ]
+      ]
+    },
+    {
+      "start": 27.338,
+      "end": 30.154,
+      "lines": [
+        [
+          {
+            "text": "¡Ah!",
+            "key": "AH",
+            "t0": 27.398,
+            "t1": 27.514
+          },
+          {
+            "text": "Las",
+            "key": "LAS",
+            "t0": 28.446,
+            "t1": 28.677
+          },
+          {
+            "text": "escondí",
+            "key": "ESCONDÍ",
+            "t0": 28.677,
+            "t1": 29.001
+          }
+        ],
+        [
+          {
+            "text": "porque",
+            "key": "PORQUE",
+            "t0": 29.071,
+            "t1": 29.279
+          },
+          {
+            "text": "quería",
+            "key": "QUERÍA",
+            "t0": 29.337,
+            "t1": 29.569
+          },
+          {
+            "text": "jugar.",
+            "key": "JUGAR",
+            "t0": 29.58,
+            "t1": 29.904
+          }
+        ]
+      ]
+    },
+    {
+      "start": 30.725,
+      "end": 32.435,
+      "lines": [
+        [
+          {
+            "text": "¡Hasta",
+            "key": "HASTA",
+            "t0": 30.785,
+            "t1": 31.051
+          },
+          {
+            "text": "luego,",
+            "key": "LUEGO",
+            "t0": 31.074,
+            "t1": 31.444
+          },
+          {
+            "text": "amigos!",
+            "key": "AMIGOS",
+            "t0": 31.641,
+            "t1": 32.185
+          }
+        ]
+      ]
+    },
+    {
+      "start": 35.336,
+      "end": 37.550000000000004,
+      "lines": [
+        [
+          {
+            "text": "¿¡Las",
+            "key": "LAS",
+            "t0": 35.396,
+            "t1": 35.628
+          },
+          {
+            "text": "encontraron",
+            "key": "ENCONTRARON",
+            "t0": 35.628,
+            "t1": 36.125
+          }
+        ],
+        [
+          {
+            "text": "en",
+            "key": "EN",
+            "t0": 36.149,
+            "t1": 36.241
+          },
+          {
+            "text": "su",
+            "key": "SU",
+            "t0": 36.241,
+            "t1": 36.357
+          },
+          {
+            "text": "nido!",
+            "key": "NIDO",
+            "t0": 36.38,
+            "t1": 36.646
+          },
+          {
+            "text": "¿Qué",
+            "key": "QUÉ",
+            "t0": 37.499,
+            "t1": 37.65
+          }
+        ]
+      ]
+    },
+    {
+      "start": 37.59,
+      "end": 40.598,
+      "lines": [
+        [
+          {
+            "text": "aventura",
+            "key": "AVENTURA",
+            "t0": 37.65,
+            "t1": 38.066
+          },
+          {
+            "text": "quieren",
+            "key": "QUIEREN",
+            "t0": 38.136,
+            "t1": 38.332
+          },
+          {
+            "text": "ver",
+            "key": "VER",
+            "t0": 38.379,
+            "t1": 38.494
+          }
+        ],
+        [
+          {
+            "text": "ahora?",
+            "key": "AHORA",
+            "t0": 38.494,
+            "t1": 38.842
+          },
+          {
+            "text": "¡Suscríbete!",
+            "key": "SUSCRÍBETE",
+            "t0": 39.723,
+            "t1": 40.348
+          }
+        ]
+      ]
+    }
+  ],
+  "legal_note": "Historia inventada para peques de 4 a 11 años"
+}
