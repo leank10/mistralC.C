@@ -1,0 +1,11 @@
+{
+  "nombre": "Promo Claude — paleta flat 2D",
+  "colores": {
+    "navy": "#0F172A",
+    "coral": "#D97757",
+    "verde_neon": "#22C55E",
+    "rojo": "#EF4444",
+    "blanco": "#F8FAFC"
+  },
+  "estilo": "flat 2D vectorial, trazos gruesos, tipografia gigante, transiciones cada 2 s"
+}
